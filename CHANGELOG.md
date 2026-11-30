@@ -4,6 +4,58 @@ Newest entry at the top. Each entry covers one weekly research cycle.
 
 ---
 
+## 2026-11-30 — Weekly research refresh
+
+### Macro context
+- **LEADERSHIP RESOLVED — Jensen Huang REINSTATED as NVDA CEO** (Nov 23): Unanimous board vote reinstated Huang as CEO/President/Director, only 11 days after his resignation. Stock surged 31% (best day since May 2003) on reinstatement, settled ~$150. Board investigation into his conduct remains open — watch for findings.
+- **Chip index -14.1% for November** — third-worst month for the semiconductor index since 1999. NVDA -26.5%, MRVL -28.4%, AMD -15.9%; AVGO -4.2% (most resilient).
+- **Post-election power sector selloff continues**: VST, CEG, GEV all remain under pressure after the Nov 4 Democratic sweep; VST hardest hit (-27% from $158 to $115).
+- **Dec 4 Section 232 MIP NOW 4 DAYS AWAY**: FSLR and SEDG remain at or near 52-week lows DESPITE the imminent catalyst. This is the week the minimum import prices on crystalline-silicon solar materials land.
+- **RKLB 101st Electron launch SUCCESS** (Nov 27): Rocket Lab executed its 101st Electron launch, triggering a ~39% weekly rally from $36 to ~$50.
+- **Quantum sector sustained selloff**: QNT fell from $52 to ~$34 (-35%) as broad quantum sector pressure from IONQ dilution/pivot and RGTI miss continued through November.
+- **COIN all-time low**: Coinbase hit $119.84 all-time low on Nov 16; partial recovery to ~$125 by Nov 30.
+- **KlarnaUSD stablecoin launched** (Nov 25): Klarna launched its own USD stablecoin for zero-fee instant transfers between Klarna accounts.
+- **Figure AI**: $39B private valuation (Nvidia-backed humanoid robots); added to IPO watch.
+
+### Price updates (verify live before trading)
+| Ticker | Prev | Now | Change | Note |
+|--------|------|-----|--------|------|
+| NVDA | $155 | $150 | −3% | Jensen Huang REINSTATED CEO Nov 23 — leadership crisis resolved; stock surged 31% from ~$125 lows then settled |
+| AVGO | $305 | $312 | +2% | Most resilient major chip (-4.2% for Nov); Dec 9 earnings IMMINENT |
+| AMD | $490 | $425 | −13% | Semis selloff; MI400 shipping intact |
+| GEV | $760 | $735 | −3% | Post-election power sector pressure continues; Huang reinstatement partial positive |
+| CEG | $285 | $268 | −6% | Post-election merchant power pressure continues |
+| VST | $158 | $115 | −27% | SHARP DECLINE — hardest-hit merchant-power name post-Nov 4 election |
+| VRT | $175 | $175 | flat | Huang reinstatement removes AI capex uncertainty overhang |
+| RKLB | $36 | $50 | +39% | SHARP RISE — 101st Electron launch SUCCESS Nov 27; +39% weekly move |
+| QNT | $52 | $34 | −35% | SHARP DROP — quantum sector sustained pressure |
+| COIN | $155 | $125 | −19% | Hit all-time low $119.84 Nov 16; partial recovery |
+| SOFI | $16 | $13.37 | −16% | Continued fintech/crypto sector weakness; Q3 fundamentals intact |
+| NTRA | $318 | $288 | −9% | Q3 2026 missed revenue estimates |
+| CRCL | $52 | $83 | +60% | RECOVERED from depressed levels; USDC fundamentals intact; ARK buying confirmed |
+| KLAR | $21 | $19 | −10% | Fintech sector weakness; KlarnaUSD stablecoin launched Nov 25 |
+| FSLR | $152 | $152 | flat | Dec 4 MIP NOW 4 DAYS AWAY (was 11 days) — urgency note updated |
+| SEDG | $22 | $22 | flat | Dec 4 MIP NOW 4 DAYS AWAY (was 11 days) — urgency note updated |
+
+### New entries
+- **Figure AI** added to ipoData pipeline — $39B private valuation (Nov 2026), Nvidia-backed humanoid robotics company; Figure 02 commercially deployed in BMW manufacturing; ~2027 IPO candidate.
+- **Shell plc (SHEL)** added to DIV section — FTSE 100 oil major, LSE-listed ~4.3% yield, no UK withholding tax, steady dividend growth post-2020 restoration, $3.5B/quarter buyback.
+
+### Key events
+- **Jensen Huang reinstated** (Nov 23): unanimous NVDA board vote reinstated him as CEO, President, Director — 11 days after resignation. 31% single-day surge, best since May 2003.
+- **GTC Washington conference** opened Nov 30 — first public event under reinstated Huang.
+- **AVGO Dec 9 earnings**: Q4 FY2026 results — the most important chip name catalyst of the week.
+- **Dec 4 Section 232 MIP**: minimum import prices on crystalline-silicon solar materials effective Dec 4; FSLR (zero-polysilicon CdTe) and SEDG (domestic inverter) are the primary beneficiaries.
+- **RKLB 101st Electron** (Nov 27): operational milestone confirmed; +39% weekly rally.
+- **KlarnaUSD stablecoin** (Nov 25): instant zero-fee USD transfers between Klarna accounts.
+
+### Income / DIV section
+- **IMB 3rd interim ex-dividend ~Nov 26-27 HAS PASSED** — holders of record as of that date will receive the payment; next ex-div is 4th interim ~Mar 2027.
+- **O (Realty Income)**: ex-dividend Nov 30 — TODAY is the last trading day for income buyers ahead of this month's payment.
+- **Shell (SHEL) ADDED**: FTSE 100 oil major, LSE-listed, ~4.3% yield, no UK withholding tax.
+
+---
+
 ## 2026-11-23 — Weekly research refresh
 
 ### Macro context
