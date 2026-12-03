@@ -8,7 +8,23 @@ Tracks which watchlist tickers have received a weekly deep-dive in the **current
 
 ## Current cycle: 4
 
-## Covered this cycle (48/89)
+## Covered this cycle (60/89)
+
+### Run 5 (2026-12-03) — stockData cross-genre sweep (~2 per genre):
+- ALAB [AI & Compute] (2026-12-03)
+- CRDO [AI & Compute] (2026-12-03)
+- FLNC [Energy & Nuclear] (2026-12-03)
+- TLN [Energy & Nuclear] (2026-12-03)
+- AMPX [Clean & Batteries] (2026-12-03)
+- ALB [Clean & Batteries] (2026-12-03)
+- KRMN [Defence & Space] (2026-12-03)
+- RDW [Defence & Space] (2026-12-03)
+- INFQ [Quantum] (2026-12-03)
+- ARQQ [Quantum] (2026-12-03)
+- AFRM [Fintech] (2026-12-03)
+- NTRA [Biotech] (2026-12-03)
+
+*(Remaining uncovered in Cycle 4: AI & Compute — NBIS, CRWV, CBRS, ANET, ETN, ARM, ANT [new IPO]; Energy & Nuclear — BWXT, UUUU, UEC, DNN; Clean & Batteries — SEDG, BE, SLDP, ARRY, EOSE, SQM; Defence & Space — ONDS, UMAC, KTOS, RCAT, ASTS; Quantum — XNDU, IQMX; Fintech — NU, SOFI, HOOD, PYPL; Biotech — RXRX, ERAS; CRYPTO — ETH, SOL, XRP, cETN)*
 
 ### Run 4 (2026-11-26) — stockData cross-genre sweep (~2 per genre):
 - AMD [AI & Compute] (2026-11-26)
