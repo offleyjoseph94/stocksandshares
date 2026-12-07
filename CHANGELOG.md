@@ -4,6 +4,107 @@ Newest entry at the top. Each entry covers one weekly research cycle.
 
 ---
 
+## 2026-12-07 — Weekly research refresh
+
+### Macro context
+- **NSA post-quantum cryptography advisory (Dec 5)**: CISA/NSA issued joint guidance on post-quantum migration timelines — triggered a quantum sector surge of +25-38% weekly. IONQ +29%, RGTI +14%, QBTS +13%, INFQ +8%, QNT +9%.
+- **Crypto quantum-security scare (Dec 5-6)**: The NSA advisory sparked FUD that quantum computers could break Bitcoin's encryption. BTC fell from ~$63K to ~$41K in 48 hours before recovering to ~$47K by Dec 7. CRCL (Circle) fell 47% ($83→$44); COIN fell 27% ($125→$91). OpenAI and Anthropic issued public rebuttals Dec 6, debunking the quantum threat to current blockchain security.
+- **IONQ India C-DAC MOU (Dec 3)**: IonQ signed a memorandum of understanding with India's Centre for Development of Advanced Computing — strategic international quantum partnership.
+- **Infleqtion at NVIDIA Accelerated Quantum Research Center**: Major validation; Infleqtion's neutral-atom hardware installed at the NVIDIA quantum research facility.
+- **Section 232 MIP LIVE (Dec 4)**: Minimum import prices on crystalline-silicon solar products went into effect. No immediate rally in solar names (FSLR $150, SEDG $21 remain near 52-wk lows) — structural tailwind not yet priced in.
+- **Bernstein STARTED Underperform on FSLR**: Despite the MIP tailwind, Bernstein initiated with Underperform; sector headwinds outweighing the catalyst near-term.
+- **OKLO Aurora SMR delay**: Aurora commercial operation delayed ~1 year beyond prior target; BofA cut PT $80→$40, UBS cut $41→$26.
+- **ITA defence sector -~10% weekly**: Sector rotation away from defence dragged AVAV ($185→$170), KTOS ($60→$55).
+- **PLTR +27% recovery**: Palantir rallied strongly from $140 to $178 — S&P 500 positioning and Q3 beat fundamentals supporting.
+- **AVGO Dec 9 earnings imminent**: Broadcom at $345 heading into the Dec 9 FY2026 Q4 earnings; AI revenue FY2027 ~$115B intact.
+- **BloomEnergy SpaceX 4.3GW fuel-cell filing** (Bloomberg Dec 1): SpaceX filed to procure 4.3GW of Bloom fuel cells for data-centre power — partial catalyst offsetting class-action pressure on BE ($258→$192).
+- **Mizuho STARTED Underperform on RKLB** ($40 PT): Counterbalanced by continued operational momentum (101st Electron Nov 27; backlog $3.57B record); RKLB continued to $57.
+- **Barclays Buy PT $55 on ASTS** (Dec 3 upgrade).
+- **BATS ex-dividend IMMINENT (December 24, 2026)**: 61.26p/share quarterly dividend — income buyers must hold by Dec 24.
+- **Lightmatter added to IPO pipeline**: ~$4.4B private valuation; AI photonic interconnect backed by Google, Nvidia and Cisco; targeting 2027 IPO.
+
+### Crypto updates
+| Ticker | Prev | Now | Change | Note |
+|--------|------|-----|--------|------|
+| BTC | $63,500 | $47,000 | −26% | Quantum-security scare Dec 5-6 → fell to $41K; recovered $47K by Dec 7 |
+| ETH | $1,915 | $1,480 | −23% | Fell with BTC in quantum-security scare |
+| XRP | $1.10 | $0.78 | −29% | Fell sharply in quantum-security scare |
+
+### Price updates (verify live before trading)
+| Ticker | Prev | Now | Change | Note |
+|--------|------|-----|--------|------|
+| NVDA | $150 | $148 | −1% | Congressional testimony positive; fundamentals intact |
+| AVGO | $312 | $345 | +11% | Dec 9 FY2026 Q4 earnings IMMINENT; AI revenue FY2027 ~$115B intact |
+| TSM | $378 | $360 | −5% | Slight pullback; Q4 guidance $52.3-54.3B record |
+| AMD | $425 | $451 | +6% | Recovery from Nov lows; MI400 racks shipping |
+| ANET | $194 | $201 | +4% | Q3 $3.66B +58.5% YoY; Q4 guidance $3.9-4.0B |
+| VRT | $175 | $180 | +3% | AI capex tailwind |
+| GEV | $735 | $785 | +7% | AI capex tailwind confirmed; Argus Buy PT $1,100 |
+| CEG | $268 | $248 | −7% | Fell 5.9% Dec 4; merchant power macro |
+| VST | $115 | $129 | +12% | Sharp recovery from lows; FY2027 guidance intact |
+| CCJ | $73 | $67 | −8% | Testing 52-wk low territory; 5th consecutive quarterly miss |
+| OKLO | $23.55 | $21 | −11% | Aurora SMR ~1yr delay; BofA $80→$40, UBS $41→$26 |
+| FSLR | $152 | $150 | −1% | MIP LIVE Dec 4; Bernstein Underperform started; near 52-wk low |
+| SEDG | $22 | $21 | −5% | MIP LIVE but no rally; near 52-wk low |
+| BE | $258 | $192 | −26% | SpaceX 4.3GW fuel-cell filing; class-action ongoing |
+| SPCX | $147 | $132 | −10% | Dipped from prior |
+| PLTR | $140 | $178 | +27% | Strong recovery; S&P 500 positioning; Q3 $2.31B +96% YoY |
+| RKLB | $50 | $57 | +14% | Continued momentum; Mizuho Underperform started ($40 PT) |
+| ASTS | $26 | $28 | +8% | Barclays Buy PT $55 upgraded Dec 3 |
+| KTOS | $60 | $55 | −8% | ITA sector pressure |
+| AVAV | $185 | $170 | −8% | ITA sector pressure |
+| IONQ | $24 | $31 | +29% | C-DAC India MOU Dec 3; NSA advisory Dec 5; Jefferies $80 |
+| RGTI | $7 | $8 | +14% | NSA quantum advisory surge |
+| QBTS | $7.5 | $8.5 | +13% | NSA quantum advisory surge; H1 bookings $36M vs $3M prior year |
+| QNT | $34 | $37 | +9% | Recovery; bookings $81M YTD |
+| QUBT | $7.25 | $7.75 | +7% | Sector momentum |
+| INFQ | $9.75 | $10.50 | +8% | Installed at NVIDIA Accelerated Quantum Research Center |
+| CRCL | $83 | $44 | −47% | SHARP — Dec 5-6 quantum-security scare; Circle USDC franchise intact |
+| COIN | $125 | $91 | −27% | Quantum-security scare; crypto panic; partial recovery |
+| HOOD | $75 | $70 | −7% | Crypto weakness |
+| KLAR | $19 | $14 | −26% | Eased from recent high |
+| SOFI | $13.37 | $13 | −3% | Steady |
+| NTRA | $288 | $306 | +6% | Recovery from Q3 miss; Signatera Japan PMDA approval intact |
+| RXRX | $3.05 | $3.20 | +5% | Steady |
+| AFRM | $73 | $70 | −4% | Slight pullback |
+
+### ETF price updates
+| ETF | Prev | Now | Key notes |
+|-----|------|-----|-----------|
+| SMH | $480 | $500 | AVGO $345 earnings imminent; AMD $451 recovery |
+| BOTZ | $33 | $33 | PLTR +27%; RKLB $57 operational momentum |
+| URA | $33 | $34 | CCJ $67 52-wk low; OKLO $21 Aurora delay |
+| NLR | $100 | $100 | CEG $248 −7%; GEV $785 +7%; VST $129 recovery |
+| ICLN | $18 | $16 | MIP LIVE Dec 4; no immediate rally; FSLR/SEDG near lows |
+| LIT | $76 | $61 | Sharp pullback; EV demand + lithium price cycle weakness |
+| ITA | $230 | $206 | Sector -10% weekly; PLTR $178 +27% buffers the basket |
+| UFO | $34 | $34 | RKLB $57; ASTS $28; SPCX $132 |
+| QTUM | $105 | $142 | MAJOR: NSA advisory Dec 5 — quantum sector +25-38% weekly |
+| FINX | $22 | $24 | CRCL $44 (−47%); COIN $91 (−27%); quantum-security scare |
+| XBI | $153 | $150 | NTRA $306 recovery; RXRX $3.20 steady |
+| IBB | $210 | $212 | Broadly stable; large-cap biopharma defensive |
+
+### Dividend / income updates
+| Ticker | Prev yield | Now yield | Note |
+|--------|-----------|-----------|------|
+| T | ~4.5% | ~5.0% | Stock dipped; payout flat since 2022 restructure |
+| MO | ~6.4% | ~5.8% | Stock ~$77; $4.44/yr annualised |
+| XOM | ~2.3% | ~2.6% | Stock ~$157 (pulled back from $177 Oct high) |
+| JNJ | ~3% | ~2.2% | Stock higher as valuation re-rates |
+| ABBV | ~3.3% | ~2.4% | Stock significantly appreciated on Skyrizi/Rinvoq execution |
+| ENB | ~5.4% | ~5.7% | Stock dipped modestly |
+| LGEN | ~7.0% | ~7.5% | Share price dipped; H2 dividend paid |
+| BATS | ~5.8% | ~5.5% | IMMINENT: ex-div December 24, 2026 (61.26p/share) |
+| AV. | ~5.5% | ~6.1% | Share price dipped since Oct 15 payout |
+| NG. | ~5.5% | ~4.0% | Share price appreciated substantially; ex-div Nov 19 passed |
+| IMB | ~6% | ~5.75% | Stock higher; FY2026 dividend 166.72p +4% YoY confirmed |
+| SHEL | ~4.3% | ~3.2% | Share price appreciated markedly |
+
+### IPO pipeline changes
+- **Lightmatter ADDED**: ~$4.4B, AI photonic interconnect (Passage interconnect chip; Envise processor), backed by Google, Nvidia, Cisco. Targeting 2027 IPO. No S-1 filed yet.
+
+---
+
 ## 2026-11-30 — Weekly research refresh
 
 ### Macro context
