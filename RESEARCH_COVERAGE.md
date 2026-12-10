@@ -8,7 +8,23 @@ Tracks which watchlist tickers have received a weekly deep-dive in the **current
 
 ## Current cycle: 4
 
-## Covered this cycle (60/89)
+## Covered this cycle (72/89)
+
+### Run 6 (2026-12-10) — stockData cross-genre sweep (~2 per genre):
+- NBIS [AI & Compute] (2026-12-10)
+- CRWV [AI & Compute] (2026-12-10)
+- BWXT [Energy & Nuclear] (2026-12-10)
+- UUUU [Energy & Nuclear] (2026-12-10)
+- SEDG [Clean & Batteries] (2026-12-10)
+- BE [Clean & Batteries] (2026-12-10)
+- ONDS [Defence & Space] (2026-12-10)
+- UMAC [Defence & Space] (2026-12-10)
+- XNDU [Quantum] (2026-12-10)
+- IQMX [Quantum] (2026-12-10)
+- NU [Fintech] (2026-12-10)
+- RXRX [Biotech] (2026-12-10)
+
+*(Remaining uncovered in Cycle 4: AI & Compute — CBRS, ANET, ETN, ARM, ANT; Energy & Nuclear — UEC, DNN; Clean & Batteries — SLDP, ARRY, EOSE, SQM; Defence & Space — KTOS, RCAT, ASTS; Fintech — SOFI, HOOD, PYPL; Biotech — ERAS; CRYPTO — ETH, SOL, XRP, cETN)*
 
 ### Run 5 (2026-12-03) — stockData cross-genre sweep (~2 per genre):
 - ALAB [AI & Compute] (2026-12-03)
