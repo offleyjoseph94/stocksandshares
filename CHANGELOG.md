@@ -4,6 +4,64 @@ Newest entry at the top. Each entry covers one weekly research cycle.
 
 ---
 
+## 2026-12-14 — Weekly research refresh
+
+### Macro context
+- **NVDA Congressional investigation + DOJ antitrust probe**: Congressional investigation escalated Dec 8-10; DOJ antitrust probe confirmed; UBS cut PT $220→$170; material weakness disclosure in financials. NVDA fell from ~$148 to ~$127 (−14%).
+- **AVGO Q4 FY2026 BEAT (Dec 9)**: Broadcom delivered record Q4 — revenue $35.4B +97% YoY, AI segment $22.3B +245% YoY; FY2027 AI revenue guide $125B (vs $115B prior). Dividend declared, ex-div Dec 21.
+- **GEV −13% (Redburn Atlantic cut)**: Redburn cut GE Vernova to Neutral with $590 PT citing AI power demand risk; outlier vs $1,127 consensus. Fell from $785 to $685.
+- **BE −8% (SpaceX deal not confirmed)**: Bloomberg clarified the 4.3GW SpaceX filing was a permit application, not a signed contract. BE risk upgraded to aggressive; fell $192→$176.
+- **VST/CEG +11% recovery**: Vistra new 15-year Diamondback Energy West Texas AI data-centre PPA announced; VST ex-div Dec 22. Constellation recovery broadly in line. VST $129→$143, CEG $248→$275.
+- **ASTS −14% (Firefly dilution)**: AST SpaceMobile issued 10M new shares for Firefly acquisition; short-term dilution headwind. Offset partly by $100M Space Force SB-AMTI contract. ASTS $28→$24.
+- **OKLO −14% (Atomic Alchemy acquisition)**: Oklo acquired Atomic Alchemy nuclear isotope subsidiary; market read it as capital deployment away from core Aurora SMR. OKLO $21→$18.
+- **CRCL/COIN recovery (+14-18%)**: Bitcoin stabilised at $47-48K following Dec 5-6 quantum-security FUD processing. CRCL $44→$51, COIN $91→$105.
+- **IONQ Canaccord NEW Buy PT $50**: Canaccord Genuity initiated IonQ with Buy and $50 PT, reinforcing Dec 7 Jefferies $80 PT. IONQ $31→$29 slight pull-back.
+- **BATS ex-dividend Dec 24 (10 days away)**: British American Tobacco 61.26p/share quarterly dividend — income buyers must hold shares by 24 December 2026. URGENT flag added.
+- **O (Realty Income) monthly payment Dec 15**: Monthly dividend payment due Dec 15 2026 for holders of record.
+
+### New additions
+- **MU (Micron Technology)** added to AI & Compute: HBM4 AI memory play; Q4 FY2026 record $8.7B revenue; primary supplier for NVDA HBM3e/HBM4; Canaccord PT $225, Piper Sandler PT $200. Price set null — verify live.
+- **SQ (Block Inc)** added to Fintech & Other: Square + Cash App + Bitcoin treasury; Q3 2026 gross profit +18% YoY; Mizuho Buy PT $120; pivoting into AI with AI-first point-of-sale. Price set null — verify live.
+
+### Price changes
+| Ticker | Prev | Now | Change | Key driver |
+|--------|------|-----|--------|-----------|
+| NVDA | $148 | $127 | −14% | Congressional investigation, DOJ probe, material weakness |
+| AVGO | $345 | $351 | +2% | Q4 FY2026 BEAT; AI rev $22.3B +245% YoY |
+| GEV | $785 | $685 | −13% | Redburn cut to Neutral/$590 |
+| OKLO | $21 | $18 | −14% | Atomic Alchemy acquisition |
+| CEG | $248 | $275 | +11% | Recovery; power sector stabilisation |
+| VST | $129 | $143 | +11% | Diamondback 15-yr West Texas PPA; ex-div Dec 22 |
+| FSLR | $150 | $145 | −3% | Near 52-wk lows; MIP live but no rally |
+| ENPH | $22 | $20 | −9% | At 52-wk lows |
+| BE | $192 | $176 | −8% | SpaceX deal clarified as permit not signed contract |
+| PLTR | $178 | $181 | +2% | Steady |
+| RKLB | $57 | $55 | −4% | Slight pull-back; Mizuho overhead |
+| ASTS | $28 | $24 | −14% | Firefly dilution; $100M Space Force contract |
+| IONQ | $31 | $29 | −6% | Slight pull-back despite Canaccord Buy PT $50 |
+| CRCL | $44 | $51 | +16% | BTC stabilising; recovering from quantum-FUD low |
+| COIN | $91 | $105 | +15% | BTC stabilising; recovering from quantum-FUD low |
+| HOOD | $70 | $72 | +3% | Slight recovery with crypto stabilisation |
+| BTC | $47,000 | $48,000 | +2% | Stabilising at $47-48K post quantum-FUD |
+
+### ETF moves
+| Ticker | Prev | Now | Change | Note |
+|--------|------|-----|--------|------|
+| SMH | $500 | $490 | −2% | NVDA drag offset by AVGO lift |
+| BOTZ | $33 | $33 | flat | PLTR $181, RKLB $55, ASTS $24 |
+| URA | $34 | $31 | −9% | OKLO Atomic Alchemy acquisition |
+| NLR | $100 | $103 | +3% | VST/CEG recovery; GEV fell |
+| ICLN | $16 | $15 | −6% | Clean energy weak; BE SpaceX clarification |
+| LIT | $61 | $59 | −3% | Lithium weak |
+| ITA | $206 | $208 | +1% | Slight stabilisation |
+| UFO | $34 | $32 | −6% | RKLB/ASTS down |
+| QTUM | $142 | $135 | −5% | Quantum cooling from Dec 1-7 surge; Canaccord note mixed |
+| FINX | $24 | $26 | +8% | CRCL/COIN recovery; SQ added this week |
+| XBI | $150 | $150 | flat | No major catalysts |
+| IBB | $212 | $212 | flat | No major catalysts |
+
+---
+
 ## 2026-12-07 — Weekly research refresh
 
 ### Macro context
