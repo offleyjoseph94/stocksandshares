@@ -8,7 +8,23 @@ Tracks which watchlist tickers have received a weekly deep-dive in the **current
 
 ## Current cycle: 4
 
-## Covered this cycle (72/89)
+## Covered this cycle (84/89)
+
+### Run 7 (2026-12-17) — stockData cross-genre final sweep:
+- CBRS [AI & Compute] (2026-12-17)
+- ANET [AI & Compute] (2026-12-17)
+- UEC [Energy & Nuclear] (2026-12-17)
+- DNN [Energy & Nuclear] (2026-12-17)
+- SLDP [Clean & Batteries] (2026-12-17)
+- EOSE [Clean & Batteries] (2026-12-17)
+- KTOS [Defence & Space] (2026-12-17)
+- ASTS [Defence & Space] (2026-12-17)
+- SOFI [Fintech] (2026-12-17)
+- HOOD [Fintech] (2026-12-17)
+- ERAS [Biotech] (2026-12-17)
+- ETH [CRYPTO] (2026-12-17)
+
+*(Remaining uncovered in Cycle 4: AI & Compute — ETN, ARM, ANT; Clean & Batteries — ARRY, SQM; Defence & Space — RCAT; Fintech — PYPL; CRYPTO — SOL, XRP, cETN) — 10 remaining for Run 8*
 
 ### Run 6 (2026-12-10) — stockData cross-genre sweep (~2 per genre):
 - NBIS [AI & Compute] (2026-12-10)

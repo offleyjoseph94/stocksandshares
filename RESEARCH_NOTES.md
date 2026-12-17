@@ -1,3 +1,496 @@
+# 2026-12-17 — Cycle 4, Run 7: CBRS, ANET, UEC, DNN, SLDP, EOSE, KTOS, ASTS, SOFI, HOOD, ERAS, ETH
+
+Cycle 4 Run 7 covers: AI & Compute (CBRS, ANET), Energy & Nuclear (UEC, DNN), Clean & Batteries (SLDP, EOSE), Defence & Space (KTOS, ASTS), Fintech (SOFI, HOOD), Biotech (ERAS), Crypto (ETH). Research date: **17 December 2026**. Figures drawn from company earnings releases, SEC filings, analyst research and secondary press coverage — re-verify live before acting. Nothing here is financial advice or a recommendation to buy or sell.
+
+Macro context (Dec 17 2026): The Dec 5–6 quantum-security scare has largely unwound — BTC recovered from ~$41K to ~$47–48K by mid-December as OpenAI and Anthropic rebuttals (Dec 6) debunked near-term quantum threats to blockchain cryptography. XRP recovered partially from its Dec 7 low of ~$0.78 but remains well below the Aug 2026 baseline. The Congressional investigation of Nvidia escalated further: House Committee requested CEO Colette Kress to testify; DOJ antitrust probe subpoena reported separately; stock erased all 2026 gains. AI infrastructure capex continues at record pace; AVGO posted a massive Q4 FY2026 beat (AI revenue $22.3B +245% YoY). Clean energy names broadly remain near 52-week lows despite Section 232 MIP going live Dec 4. Fed funds at 3.75–4.0% (FOMC paused at the November meeting). US defence spending upcycle intact; quantum sector absorbed the Dec 5–6 panic and stabilised.
+
+---
+
+## CBRS — Cerebras Systems
+**Genre: AI & Compute | Ticker: NASDAQ:CBRS | Risk: Moonshot | Price: ~$190 (verify live)**
+
+### What it does and how it makes money
+Cerebras Systems makes wafer-scale AI accelerator chips — a radically different architecture from Nvidia's GPU approach. Rather than packaging many small chips together (chiplets), Cerebras etches a single processor across an entire 300mm silicon wafer: the CS-3 and now CS-4. Each chip has hundreds of thousands of cores and terabytes-per-second of on-chip memory bandwidth, eliminating the inter-chip communication bottleneck that limits GPU clusters. Revenue comes from two routes: (1) **cloud access** — customers access Cerebras hardware via the Cerebras Cloud Service and pay per compute unit; (2) **on-premise hardware sales** — enterprises and governments buy CS-series systems outright. The cloud model is growing faster (+281% YoY in Q2 2026). Cerebras IPO'd on Nasdaq on **May 14, 2026** at $185, initially surging ~70%+ before settling. OpenAI is its anchor commercial partner.
+
+### Latest results and financial health (most recent available: Q2 2026)
+- Cloud revenue: **+281% YoY in Q2 2026**
+- **Remaining performance obligations (RPO / backlog): $25.4B** — the most compelling single data point
+- **CS-4 announced at Supernova event (Sep 2026):** claimed fastest AI accelerator, up to 30× GPU throughput improvement vs prior generation; entering general availability in Q3 2026
+- GAAP revenue in Q2 reportedly missed consensus; cloud trajectory is the more relevant growth vector
+- Price: ~$190 (near IPO level of $185); lock-up expiry (standard 180 days from May 14 IPO) occurred ~Nov 2026 and may have created post-IPO selling pressure
+
+### Bull thesis
+The wafer-scale architecture solves a genuine physics problem: at scale, communication bandwidth between GPU chiplets becomes the bottleneck, particularly for large-language-model inference. Cerebras chips have ~100× more on-chip memory bandwidth than GPU alternatives, which matters most for inference of frontier models (100B+ parameters). The $25.4B RPO provides extraordinary forward revenue visibility. CS-4's claimed 30× throughput improvement — if it delivers in production — would be a step-function advantage. OpenAI as anchor client validates the technology at the highest end of the market.
+
+### Catalysts ahead
+- **CS-4 GA confirmation:** Whether CS-4 delivers its headline performance claims in production workloads (benchmark data expected Q4 2026 / H1 2027)
+- **New hyperscaler or government customer wins**
+- **Q3/Q4 2026 earnings** — Q2 was mixed on GAAP; subsequent quarters will show whether +281% cloud growth sustained
+- Post-lock-up price stabilisation
+
+### Main risks and what would break the thesis
+- **Customer concentration: OpenAI dominance.** If OpenAI migrates inference workloads back to Nvidia (which Nvidia is aggressively pursuing via Blackwell optimisation), Cerebras faces a sudden revenue cliff
+- **Execution on CS-4:** Claims of 30× throughput require real-world proof; Nvidia, AMD and custom ASICs will respond aggressively
+- **Q2 GAAP revenue miss** confirms the business is not yet at scale on headline revenue
+- **IPO lock-up overhang** (Nov 2026 expiry) may have created institutional selling pressure
+- **Ecosystem limitation:** CUDA is the de facto AI training standard; Cerebras has its own software stack, still a barrier to broader adoption outside OpenAI-ecosystem workloads
+
+### Competitive position
+Most architecturally differentiated AI chip company in public markets — no comparable wafer-scale alternative listed. Closest competitor is Groq (private). Nvidia dominates training; Cerebras is specifically optimised for inference of very large models.
+
+### Valuation sense-check
+At ~$190 with $25.4B RPO, the question is whether the backlog converts. If even a third converts over 3–5 years, annual revenue would be substantial. The IPO opened at ~$315, settled to ~$190 — market is pricing in scepticism about GAAP miss and lock-up pressure. Technology differentiation is real; commercial execution at scale against Nvidia is the risk. Moonshot sizing only.
+
+---
+
+## ANET — Arista Networks
+**Genre: AI & Compute | Ticker: NYSE:ANET | Risk: Balanced | Price: ~$201 (Dec 2026)**
+
+### What it does and how it makes money
+Arista Networks designs and sells **cloud networking hardware and software** — primarily high-speed Ethernet switches and routing software for hyperscale data centres. Its product portfolio includes the EOS (Extensible Operating System) software that runs on its switches, and increasingly **AI cluster networking** (the cabling and switching fabric connecting thousands of GPUs into a coherent training/inference system). Revenue splits approximately 55–60% hardware / 40–45% software and services, with software growing faster. Top customers: Microsoft, Meta, Google, and other cloud hyperscalers. Arista does not manufacture its own chips — it uses merchant silicon (Broadcom/Marvell switching ASICs) and differentiates through software, keeping margins high and capex low.
+
+### Latest results and financial health (Q3 2026, Nov 3 2026)
+- **Revenue: $3.66B, +58.5% YoY** — record growth rate since the IPO
+- Beat consensus of $3.3B by ~11%
+- **Non-GAAP EPS: $1.20 vs $1.08 estimate** (beat)
+- **Q4 2026 guidance: $3.9–4.0B, EPS $1.26–1.30** — well above $3.6B/$1.14 consensus
+- **Cash: $14.4B; debt: zero** — fortress balance sheet
+- Added to the **S&P 100**
+- Gross margin: consistently ~62–65% (non-GAAP); operating margin ~40%+ (non-GAAP)
+
+### Bull thesis
+Every Nvidia GPU rack needs an Ethernet switch to connect to the rest of the AI cluster. As hyperscalers build out 100,000+ GPU clusters, the networking fabric scales proportionally. Arista's moat is **EOS** — a single software codebase managing every switch in the data centre, with proven reliability at the most demanding AI workloads. The 58.5% revenue growth rate — the **fastest since the IPO** — is evidence that the AI capex cycle is Arista's primary growth engine. No debt, $14.4B in cash, zero dependency on government contracts or speculative technology. Best risk/reward in the AI & Compute section of the watchlist.
+
+### Catalysts ahead
+- **Q4 2026 earnings (Jan/Feb 2027):** Guidance already implies $3.9–4.0B; a beat would validate continued AI cluster buildout momentum
+- **800G networking cycle:** Next-gen ports needed for Nvidia Blackwell and Vera Rubin GPU clusters; Arista well-positioned
+- **S&P 100 membership:** Index fund inflows add structural demand
+- Potential new hyperscaler commitments
+
+### Main risks and what would break the thesis
+- **Customer concentration:** Microsoft is the single largest customer (~30–35% of revenue); any Microsoft capex slowdown or in-house networking shift would be painful
+- **Cisco competition:** Making moves to compete in AI cluster networking; better-resourced than any other Arista rival
+- **AI capex slowdown:** The entire thesis depends on hyperscaler AI infrastructure spending continuing at current rates
+- **Multiple compression:** At ~100× earnings (non-GAAP), any growth deceleration triggers significant de-rating
+
+### Competitive position
+No. 1 in hyperscale cloud networking by market share. EOS software stack creates high switching costs once the entire data centre is managed by it. Cisco and Juniper are the main alternatives; Arista's software-first approach is structurally differentiated.
+
+### Valuation sense-check
+At $201/share, Arista trades at roughly 50–55× forward non-GAAP EPS (est. ~$3.80–4.00 for FY2027). Expensive on a trailing basis, but justified by 50%+ growth and a pristine balance sheet. The risk is growth normalising back to 15–20% once the peak AI buildout period passes; at that point, re-rating is likely. Near-term, the Q4 2026 guidance print is the best-telegraphed catalyst in the watchlist.
+
+---
+
+## UEC — Uranium Energy Corp
+**Genre: Energy & Nuclear | Ticker: NYSE:UEC | Risk: Aggressive | Price: ~$13 (Dec 2026)**
+
+### What it does and how it makes money
+Uranium Energy Corp is a **US-based uranium producer and developer** focused exclusively on domestic US production via **in-situ recovery (ISR)** — a low-cost extraction method that injects water into uranium-bearing sandstone layers, dissolves uranium, then pumps it out. Its US projects are in Wyoming (Christensen Ranch, Burke Hollow) and Texas (Palangana, Reno Creek). UEC also holds projects in Paraguay (Oviedo) and acquired the Uranium One Americas assets (2022), which included a large uranium inventory of ~4.3M lbs. Revenue is generated from uranium sales to US utilities under spot and term contracts.
+
+**Key differentiation:** UEC has **zero Russian/Kazakh uranium exposure** — all production is domestic US. Following 2022 legislation banning Russian uranium imports into US utilities, domestic producers like UEC became strategically important.
+
+### Latest results and financial health (FY/Q3 2026)
+- Uranium price benchmark: **~$88–89/lb** (spot, Dec 2026) — up from ~$50/lb in 2022
+- August 2026 rally: **+38%** to ~$13 from ~$9.55
+- **Analyst consensus target: ~$18.03** — ~39% upside from $13
+- Wyoming ISR (Christensen Ranch expanding) and Texas ISR operational
+- No dividend
+
+### Bull thesis
+(1) **Domestic production moat**: Russian import ban means US utilities must source domestic uranium; UEC is one of the few US companies actually producing. (2) **Low-cost ISR model**: ISR production cost (~$15–25/lb) gives UEC positive margins at $88/lb uranium. (3) **AI power demand → nuclear buildout**: the structural driver of uranium demand is nuclear's resurgence as AI data centres need reliable baseload power. Every new SMR and nuclear uprate needs uranium fuel. (4) **No Russian/Kazakh exposure** satisfies US utility procurement security requirements.
+
+### Catalysts ahead
+- **Contract announcements** with US utilities locking in long-term delivery at $80–100/lb
+- **Wyoming ISR expansion milestones** — production rate increases at Christensen Ranch
+- **Uranium spot price movement**: a move from $88 to $100/lb is directly accretive
+- Nuclear policy tailwinds: DOE loan programmes, AI-linked power demand
+
+### Main risks and what would break the thesis
+- **Uranium price reversal**: A fall to $50/lb deteriorates UEC's economics materially
+- **ISR permitting/regulatory risk**: New water quality regulations or permitting delays could slow Wyoming expansion
+- **Competition from better-capitalised peers**: Cameco (CCJ) dominates the global uranium supply chain; Kazatomprom could flood supply to suppress prices
+- **No dividend, speculative:** entirely capital-gain dependent
+
+### Competitive position
+UEC is the most accessible US-domiciled pure-play ISR uranium producer for retail investors. Smaller than Cameco but structurally favoured in the US domestic procurement narrative. Analyst consensus target $18.03 implies meaningful upside but the uranium price is the dominant variable.
+
+### Valuation sense-check
+At $13, the analyst consensus target of $18.03 implies ~39% upside. Stock correlates closely with uranium spot price. At $88–89/lb, economics are reasonable but UEC is not a screaming bargain. Pure commodity leverage play — size accordingly.
+
+---
+
+## DNN — Denison Mines
+**Genre: Energy & Nuclear | Ticker: NYSE:DNN | Risk: Moonshot | Price: ~$3.80 (Dec 2026)**
+
+### What it does and how it makes money
+Denison Mines is a **Canadian uranium developer** focused on the **Athabasca Basin** — the world's highest-grade uranium district in northern Saskatchewan. Its flagship project is **Wheeler River**, which contains two deposits: Phoenix (high-grade conventional) and Gryphon. The Phoenix deposit is being developed using **in-situ recovery (ISR)** — a first for the deep, high-grade Athabasca Basin. If Wheeler River's ISR approach proves out commercially, it would dramatically reduce capital and operating costs vs conventional underground mining.
+
+Revenue currently comes from **royalties and service fees** (through its uranium-focused services subsidiary) and a **22.5% mill interest at McLean Lake** (generates processing revenue when third-party ore is processed). Wheeler River is not yet in production.
+
+### Latest results and financial health (2025–2026)
+- **Wheeler River preliminary feasibility study (PFS):** Demonstrated strong economics for ISR at high-grade Athabasca ore; technical de-risking ongoing
+- August 2026 uranium rally: **DNN surged ~33%** to ~$3.80
+- **Analyst median target: $4.81; highest target: $5.55**
+- Pre-production: no uranium sales revenue from primary production
+- Raised convertible financing to fund development; balance sheet primarily equity-financed
+- No dividend; not on Revolut (Trading 212 route)
+
+### Bull thesis
+(1) **Athabasca Basin is the world's richest uranium district** — ore grades at Wheeler River (~19% uranium by weight in Phoenix) are 10–20× the global average. (2) **ISR at Athabasca is a potential paradigm shift** — conventional deep-basement Athabasca mines are capital-intensive; if Denison proves ISR feasibility at Wheeler River, it unlocks lower-cost development. (3) **Uranium price cycle:** At $88–89/lb, the economics of Wheeler River are strongly positive; NPV is highly sensitive to long-term uranium price assumptions. (4) **Optionality:** several additional Athabasca projects; a bull uranium cycle benefits the whole portfolio.
+
+### Catalysts ahead
+- **Wheeler River ISR pilot confirmation** — the critical technical de-risking catalyst; pilot test programme ongoing
+- **Uranium spot price sustained above $80/lb**
+- **Partnering/JV announcements** with a major uranium producer (Cameco, Kazatomprom) would de-risk development financing
+- **Wheeler River production decision / construction approval** (expected 2027–2028)
+
+### Main risks and what would break the thesis
+- **ISR at Athabasca depth is unproven at commercial scale.** The Phoenix ISR approach has not been done at this grade/depth before; if the pilot fails, the development plan changes fundamentally
+- **Pre-production developer risk:** No cash flow from uranium sales; entirely dependent on equity/debt markets for funding
+- **Uranium price risk:** A fall to $60/lb would make Wheeler River's economics marginal
+- **Political/stakeholder risk:** Canadian First Nations consultation requirements can delay or block projects in the Athabasca Basin
+
+### Competitive position
+One of the most-watched Athabasca uranium developers due to Wheeler River's exceptional grades. Competes with Nexgen Energy (Arrow deposit — another world-class Athabasca discovery), UEC, and others for investor capital. Wheeler River is higher grade than Arrow but further behind in permitting timeline.
+
+### Valuation sense-check
+At $3.80, the median analyst target of $4.81 implies ~27% upside. This is a **pre-production uranium developer** — paying for optionality on Wheeler River's development. The uranium bull case supports the thesis; the binary ISR technical risk justifies moonshot-only sizing.
+
+---
+
+## SLDP — Solid Power
+**Genre: Clean & Batteries | Ticker: NASDAQ:SLDP | Risk: Moonshot | Price: ~$2.15 (Dec 2026)**
+
+### What it does and how it makes money
+Solid Power is a **pre-revenue solid-state battery (SSB) developer** focused on enabling next-generation EV batteries with higher energy density and improved safety vs conventional lithium-ion. Its approach uses a **sulphide-based solid electrolyte** replacing the flammable liquid electrolyte in conventional batteries. Business model: **licensing technology to OEM partners (BMW and Ford)** who manufacture cells within their own existing production infrastructure — avoiding the billions in capex required to build a gigafactory. Revenue currently comes from **R&D service fees** from BMW and Ford joint development agreements, plus grant income.
+
+### Latest results and financial health
+- **US DoE award: $50M (2026)** — non-dilutive grant funding for 150% electrolyte production capacity expansion
+- BMW and Ford development partnerships active (both OEMs subjected Solid Power to rigorous technical evaluation)
+- Pre-revenue: minimal income from R&D service fees
+- Price: ~$2.15 (down from $3.40 prior snapshot); microcap; not on Revolut — Trading 212 route
+- Cash runway approximately extends through 2026–2027; DoE award extends the timeline
+
+### Bull thesis
+Solid-state batteries offer 20–50% more energy density, faster charging, no thermal runaway, and potentially longer cycle life vs lithium-ion — widely seen as the next EV battery step-change. BMW and Ford partnerships are **de-risking signals** from two of the most demanding OEM validation processes in the world. The licence model avoids gigafactory capex. The DoE grant adds non-dilutive funding. If BMW achieves pilot-line qualification of Solid Power cells, the commercialisation path is confirmed.
+
+### Catalysts ahead
+- **BMW/Ford cell qualification milestones** — the binary catalyst; pilot-line qualification at either OEM's facility
+- **Electrolyte scale-up** (DoE-funded 150% capacity expansion)
+- **Q-Series cell performance data** — public benchmarks showing competitive energy density and cycle life
+
+### Main risks and what would break the thesis
+- **Commercialisation timeline:** Solid-state batteries have been "5 years away" for a decade; manufacturing sulphide electrolytes at automotive-grade precision at scale remains unsolved
+- **OEM dependency:** If BMW or Ford cancels or pauses the development programme, Solid Power loses its primary commercialisation path
+- **Capital needs:** Even with DoE funding, additional capital will be needed if OEM qualification takes longer than expected
+- **Competitor risk:** QuantumScape (sulphide-free), Samsung SDI, Toyota and others are racing to commercialise SSB simultaneously
+
+### Competitive position
+Sulphide electrolyte approach is distinct from QuantumScape's oxide approach — different manufacturing trade-offs. The OEM-licence model differs from QS (which is building its own manufacturing). BMW dual-partnership (both SLDP and QS have BMW relationships) means BMW is hedging, not choosing.
+
+### Valuation sense-check
+At $2.15, market cap ~$300–400M — essentially pure optionality on SSB commercialisation by 2028–2030. High risk of further dilution; binary outcome on BMW/Ford qualification. Size as a true moonshot.
+
+---
+
+## EOSE — Eos Energy Enterprises
+**Genre: Clean & Batteries | Ticker: NASDAQ:EOSE | Risk: Moonshot | Price: null/verify live (52-week range ~$4–$20)**
+
+### What it does and how it makes money
+Eos Energy is a US-based developer and manufacturer of **zinc-based long-duration energy storage (LDES)** systems — the Z3 battery. Unlike lithium-ion (which dominates short-duration storage), zinc batteries are designed for **4–12 hour storage durations**: the gap between what lithium-ion does economically and what the grid needs for overnight storage and load shifting. Eos's Z3 uses an aqueous zinc-based electrolyte that is **non-flammable, non-toxic and contains no critical minerals** (no lithium, cobalt or nickel). Target markets: utility-scale grid storage, remote microgrids, and commercial/industrial behind-the-meter. Manufacturing at Turtle Creek, Pennsylvania.
+
+### Latest results and financial health
+- **Raised $75M from Hudson Bay Capital (2026)** — a dilutive capital raise extending operational runway; Hudson Bay is a hedge fund, suggesting this may be structured/convertible rather than pure equity
+- Price: null (unconfirmed as of Dec 14 2026); 52-week range **$4–$20** — extremely volatile microcap
+- Pre-profitability: heavy cash burn to fund manufacturing ramp and R&D
+- Not easily buyable on Revolut; Trading 212 is the route
+
+### Bull thesis
+Grid-scale LDES is a **genuine gap in the market**: as solar and wind penetration exceeds 20–30% of grid capacity, the grid needs multi-hour storage that lithium-ion cannot provide economically. Eos's zinc chemistry avoids the **critical mineral supply chain** that makes lithium-ion expensive and geopolitically sensitive. No fire risk means lower insurance and simpler siting. US IRA investment tax credits for LDES improve project economics. If Eos achieves manufacturing cost targets, the Z3 could be cost-competitive for 6-hour storage.
+
+### Catalysts ahead
+- **Utility-scale order announcements** — converting the pipeline to named, contracted projects
+- **Cost reduction milestones**: achieving $/kWh targets that make Z3 competitive vs pumped hydro
+- **IRA benefit realisation at project level**
+- **Strategic partnership or acquisition** (a larger energy storage player taking a position or acquiring Eos)
+
+### Main risks and what would break the thesis
+- **Cash burn / solvency risk:** The $75M Hudson Bay raise is likely structured with dilutive warrants/conversion; the company has repeatedly needed capital; another raise in difficult conditions could be highly dilutive or fail entirely
+- **LDES is early-stage:** Pumped hydro is the dominant technology; no LDES technology has achieved mass-market cost competitiveness yet
+- **Manufacturing at scale:** Transitioning from hand-assembled to factory-scale zinc battery production has been slower and more capital-intensive than planned
+- **Policy risk:** Any change to IRA storage credits would impact project economics
+
+### Competitive position
+Competing with Form Energy (iron-air, private), Ambri (liquid metal, private), ESS Inc., and pumped hydro for the multi-hour storage market. The addressable market is real; execution remains unproven across all competitors.
+
+### Valuation sense-check
+Effectively un-priceable on traditional metrics — pre-profitability, capital raise dependent, revenue traction unconfirmed. The 52-week range of $4–$20 is itself the risk/reward. Pure option on LDES commercialisation. Only moonshot-sized position appropriate.
+
+---
+
+## KTOS — Kratos Defense & Security Solutions
+**Genre: Defence & Space | Ticker: NASDAQ:KTOS | Risk: Aggressive | Price: ~$55 (Dec 2026)**
+
+### What it does and how it makes money
+Kratos Defense is a **US defence and national security technology company** with three main revenue streams:
+1. **Unmanned Systems:** Maker of the **XQ-58A Valkyrie** loyal-wingman/affordable autonomous air vehicle and high-speed tactical drone targets — the Valkyrie is a testbed for the US Air Force's Collaborative Combat Aircraft (CCA) programme
+2. **Turbine Technologies:** High-speed air-breathing propulsion for hypersonic targets (HiCAT programme, BQM-167 supersonic aerial target) — Kratos provides hypersonic targets to test US missile defence
+3. **Government Solutions:** Command and control systems, satellite ground systems, cyber security and electronic warfare for the US military — including the new **$100M space monitoring contract** (H2 2026)
+
+Revenue is predominantly from US government contracts; a small and growing commercial satellite ground systems segment adds some diversification.
+
+### Latest results and financial health (FY/Q3 2026)
+- **$100M space monitoring contract awarded** (H2 2026) — material win for the government solutions segment
+- **Valkyrie production pipeline** active: US Air Force CCA Programme is funded and proceeding; Kratos is the low-cost/affordable alternative to Lockheed/Boeing for loyal wingman
+- **ITA (US defence ETF) fell ~10% Dec 1–7** — broad sector pressure; KTOS pulled from ~$60 to ~$55
+- Revenue: lumpy government schedule; FY2026 run-rate ~$1.1B+ (verify live)
+- No dividend
+
+### Bull thesis
+(1) **Affordable autonomous systems** are the dominant procurement trend: the Pentagon's "Replicator" initiative targets thousands of affordable drones by 2025–2026 to counter China; Kratos's low-cost expendable approach is exactly what the programme calls for. (2) **Valkyrie and CCA:** The XQ-58A Valkyrie is the most prominent affordable CCA demonstrator; if the USAF transitions to CCA-heavy force structure, Kratos is a primary beneficiary. (3) **Hypersonic testing demand:** US missile defence investment is at a multi-decade high; Kratos's targets are essential. (4) **$100M space monitoring contract** confirms Kratos's space domain awareness credibility.
+
+### Catalysts ahead
+- **CCA Programme production contract award**: transition from R&D/demonstrator to low-rate initial production
+- **Golden Dome programme interest** (US missile defence architecture): hypersonic targets are directly relevant
+- **New named government contract awards** (Q4 2026 and 2027)
+- Sector recovery from the Dec 1–7 ITA selloff
+
+### Main risks and what would break the thesis
+- **Programme cancellation or pivot**: If the USAF cancels CCA or the affordable drone programme is restructured, Kratos's pipeline shrinks
+- **Competition from larger primes**: Lockheed, Boeing, Northrop Grumman all have autonomous drone programmes
+- **Budget sequestration risk**: US defence spending is bipartisan, but budget deals can trim near-term spending for smaller contractors
+- **Revenue lumpiness:** Irregular contract delivery can produce a sharp miss in a single quarter
+
+### Competitive position
+Unique in publicly listed defence: a **pure-play affordable autonomous systems** company at meaningful scale. AVAV (AeroVironment) is the closest peer (tactical UAS/loitering munitions); KTOS focuses on larger autonomous aircraft and hypersonic targets. At $55, below analyst consensus, the market is not fully pricing in the CCA opportunity.
+
+### Valuation sense-check
+At $55, Kratos trades at a modest premium to tangible book; non-GAAP EPS guidance for FY2027 roughly $0.40–0.50, implying ~110–140× P/E — high, but typical for defence growth companies with clear government programme optionality. The proper framework is an EV/Revenue multiple; at ~3–4× revenue, $55 is roughly appropriate. The re-rating catalyst is a CCA production contract award.
+
+---
+
+## ASTS — AST SpaceMobile
+**Genre: Defence & Space | Ticker: NASDAQ:ASTS | Risk: Moonshot | Price: ~$24 (Dec 2026)**
+
+### What it does and how it makes money
+AST SpaceMobile is building a **direct-to-mobile (D2M) broadband network delivered from low Earth orbit (LEO)** using large-aperture satellites. Its BlueBird satellite constellation connects directly to ordinary smartphones (no special hardware required) using the same cellular spectrum licensed to its MNO (mobile network operator) partners. Revenue model: **wholesale revenue-sharing agreements with carrier partners** — AT&T, Verizon, Vodafone, Orange, Telefonica, and Deutsche Telekom are all signed partners. ASTS earns a share of revenue from the connectivity service, which carriers sell under their own branding.
+
+Block 1 commercial BlueBird constellation (5 satellites) is now operational for commercial beta testing; claims ~200 Mbps per beam.
+
+### Latest results and financial health (Q2 2026)
+- **Q2 2026 revenue: $31.5M** (from $1.2M a year ago — massive sequential acceleration from commercial beta launch)
+- **FY2026 guidance: $150–200M**
+- **Cantor Fitzgerald price target: $90** (~275% upside from $24)
+- **Dilution event Dec 8–14:** Registered direct offering to Firefly Aerospace of **10M Class A shares** filed; stock fell ~14% to ~$24
+- **New contract (Dec 8–14): $100M US Space Force contract** for SB-AMTI (Space-Based Advanced Moving Target Indication) — validates the constellation's strategic value
+- Class action lawsuit filed Oct 2026 — ongoing overhang
+- SpaceX (via Starlink direct-to-device) is the primary competitive threat
+
+### Bull thesis
+(1) **Carrier partner ecosystem locked in:** Seven major global MNOs representing billions of mobile subscribers are committed partners — massive potential addressable market. (2) **D2M connectivity solves real dead-zones:** 2.3B people live in areas with no cellular coverage. (3) **Revenue trajectory accelerating:** $1.2M to $31.5M QoQ is a step-function. (4) **US defence credibility:** The $100M Space Force contract adds a government revenue stream independent of commercial MNO timing.
+
+### Catalysts ahead
+- **Commercial launch of D2M service** with AT&T/Verizon in the US — converting beta to full commercial
+- **Block 2 satellite launches** — scaling from 5 to 60+ satellites
+- **FY2026 revenue report** — either confirms or disappoints the $150–200M guidance
+- Space Force contract delivery milestones
+
+### Main risks and what would break the thesis
+- **SpaceX Starlink direct-to-device** has significantly more constellation scale — if Starlink wins the D2M race before ASTS achieves mass commercial scale, the narrative weakens
+- **Dilution:** Each equity raise is dilutive; the Firefly deal is the latest in a string of capital raises
+- **Technical risk:** Large-aperture LEO satellites providing cellular-quality service globally is still being proven
+- **Class action legal overhang** (filed Oct 2026)
+
+### Competitive position
+In a **two-horse race with SpaceX** for D2M. Differentiation: carrier-agnostic model (working with AT&T/Verizon simultaneously vs Starlink's exclusive T-Mobile relationship). But SpaceX's production scale (Starlink at 5,000+ satellites vs ASTS's 5-satellite Block 1) is a severe constraint.
+
+### Valuation sense-check
+At $24, with $150–200M FY2026 revenue guidance, priced at roughly 30–50× forward revenue — an extremely high multiple embedding the D2M market developing as expected. Cantor's $90 target requires all of this to execute. Class action, dilution, and SpaceX risk make this a moonshot-only position.
+
+---
+
+## SOFI — SoFi Technologies
+**Genre: Fintech | Ticker: NASDAQ:SOFI | Risk: Balanced | Price: ~$13 (Dec 2026)**
+
+### What it does and how it makes money
+SoFi Technologies is a **US digital-first financial services company** (neobank) with a **federal banking charter** (SoFi Bank, N.A.) — a key competitive advantage. Its businesses:
+1. **Lending** (~50–55% of revenue): Student loan refinancing, personal loans, home loans, credit cards; the federal charter allows SoFi to hold loans on balance sheet and fund them via deposits at lower cost
+2. **Financial Services** (~30–35%): Deposit accounts (SoFi Money), brokerage, Crypto, robo-advisory, life insurance — ARPU-expanding services driving member lifetime value
+3. **Technology Platform** (~15%): Galileo (payments and accounts infrastructure) and Technisys (core banking platform for third-party banks) — B2B SaaS-like businesses processing over 150M accounts
+
+The banking charter is the structural moat: SoFi's cost of deposits (~2.5–3.0%) is lower than unsecured borrowing costs, improving net interest margin.
+
+### Latest results and financial health (Q3 2026, Oct 27 2026)
+- **Q3 2026 revenue: $1.4B, +44% YoY** — record quarterly revenue
+- **Non-GAAP EPS: $0.18 vs $0.17 consensus** (beat)
+- **FY2027 EPS guidance raised to ~$0.90** — first time providing forward guidance this far out; a bullish signal from management
+- Stock surged ~+13% to ~$20.50 on Q3 print, then retraced to ~$13 (broader fintech/crypto selloff, CFPB concerns under Democratic administration)
+- **SoFiUSD stablecoin** (Mastercard partnership) launched Sep 22 2026
+- **Piper Sandler Overweight PT $22** (~69% upside from $13)
+- Members: 10M+ SoFi Money members (Oct 2026 trajectory)
+
+### Dividend history / income potential
+SoFi pays **no dividend** — growth company reinvesting all capital. Capital-gain-only proposition currently.
+
+### Bull thesis
+(1) **Federal banking charter advantage**: Lower-cost deposits give SoFi a structurally better NIM than fintech lenders without charters. (2) **High-income member base**: SoFi historically targets students and professionals with above-average income; credit quality has been better than peers. (3) **SoFiUSD stablecoin**: GENIUS Act framework creates a pathway for regulatory participation in US payments, potentially a significant new revenue stream. (4) **At $13, trading at multi-year lows** with Q3 results confirming strong fundamentals — market is pricing in macro/regulatory risk, not operating deterioration.
+
+### Catalysts ahead
+- **Q4 2026 / FY2026 earnings** — confirmation of the FY2027 EPS $0.90 trajectory
+- **SoFiUSD commercial launch** — scaling the stablecoin into actual payment flows
+- **Tech platform growth**: each bank or fintech adopting Galileo/Technisys is recurring SaaS-like revenue
+- **Student loan refinancing recovery**: as rates normalise and graduates return to refinancing student debt, SoFi's core original product grows
+- **CFPB regulatory clarity**: confirmation of what the Democratic-sweep CFPB means for SoFi's lending products
+
+### Main risks and what would break the thesis
+- **Higher-for-longer rates (3.75–4.0%)**: mortgage and home loan originations suppressed; SoFi's loan growth is slower than its 2021–2022 rates
+- **Credit quality:** A macro downturn hitting high-income professionals (tech/finance layoffs) would hit SoFi's loan portfolio; not fully priced in at $13
+- **CFPB / Democratic regulatory risk:** A more active CFPB could restrict SoFi's overdraft or lending products
+- **Competition from incumbents**: JPMorgan Chase, Bank of America, and Wells Fargo investing heavily in digital banking
+
+### Competitive position
+Better positioned than pure-play fintech lenders (Upstart, Avant) because of the banking charter. Technology Platform (Galileo) differentiates it from Chime, Dave, and other neobanks. High-income, full-service positioning is a defensible niche.
+
+### Valuation sense-check
+At $13 and ~$0.90 FY2027 EPS, the forward P/E is ~14× — cheap for a fintech growing revenue 40%+ YoY. The stock retraced from $20.50 (post-Q3) to $13 purely on sentiment (fintech selloff, CFPB fears) — the fundamentals have not deteriorated. At 14× forward earnings, there is a reasonable margin of safety if EPS guidance holds. This is one of the cleaner value propositions in the Fintech section of the watchlist.
+
+---
+
+## HOOD — Robinhood Markets
+**Genre: Fintech | Ticker: NASDAQ:HOOD | Risk: Aggressive | Price: ~$72 (Dec 2026)**
+
+### What it does and how it makes money
+Robinhood is a **US retail brokerage platform** that pioneered commission-free trading. Its revenue comes from:
+1. **Net interest revenue** (~40–45% of total): interest on cash balances, margin lending, idle cash — benefits from higher interest rates
+2. **Transaction-based revenue** (~30–35%): Payment for order flow (PFOF) on options (the dominant driver), equities, and crypto — crypto PFOF is volatile with crypto markets
+3. **Subscription and services** (~20–25%): Robinhood Gold (premium subscription ~$5/month), Gold Card (a new high-cashback credit card), and Robinhood Retirement (IRA with 1–3% match)
+4. **Prediction markets (new, growing fast):** Regulated prediction markets grew **+6× YoY in Q3 2026**, partially offsetting the sharp crypto revenue decline
+
+**New developments (2026):**
+- **US stock trading for UK/international users** launched Nov 2026 — first step toward becoming an international platform
+- Crypto revenue fell sharply (-55% YoY in Q3) due to crypto market weakness
+
+### Latest results and financial health (Q2 & Q3 2026)
+- **Q2 2026:** EPS $0.62 vs $0.41 consensus (massive beat); **net income $573M**; EBITDA margin **56.65%** — exceptional for a fintech
+- **Q3 2026:** Crypto revenue -55% YoY; prediction markets +6× YoY; overall revenue stabilised
+- **CLARITY Act (Sep 3 2026)** signed — reduces regulatory uncertainty for Robinhood's crypto brokerage
+- Robinhood Gold Card growing (high-cashback premium product)
+- Price: ~$72 (Dec 2026); recovering from Dec 5–6 quantum scare selloff
+
+### Dividend history
+Robinhood pays no dividend — growth company.
+
+### Bull thesis
+(1) **Q2 2026 showed exceptional profitability** — $573M net income and 56.65% EBITDA margin demonstrates Robinhood is now a highly profitable financial platform, not a loss-making startup. (2) **Diversification is real:** Prediction markets at +6×, retirement accounts growing, Gold Card launching — Robinhood is becoming a full financial platform. (3) **CLARITY Act structural tailwind**: Crypto can now recover into a clearer framework, which benefits crypto-dependent PFOF revenue. (4) **International expansion**: The November 2026 US stock trading launch for non-US users opens a large new addressable market.
+
+### Catalysts ahead
+- **Bitcoin/crypto recovery**: As crypto prices recover post-quantum scare, Q4 crypto revenue should improve from Q3's -55% decline
+- **Prediction markets regulation**: If the CFTC provides a clear framework, this segment can grow significantly
+- **International user growth milestones** (UK/EU users trading US stocks)
+- **Robinhood Retirement AUM milestones**: as the IRA+match programme gains assets, subscription and recurring fee revenue grows
+
+### Main risks and what would break the thesis
+- **Crypto dependency:** Despite diversification, revenue is still meaningfully tied to crypto trading volume; a prolonged crypto bear market suppresses revenue
+- **PFOF ban risk:** SEC rulemaking to ban payment for order flow has been debated for years; if enacted, it would force a revenue model restructuring
+- **Competition from full-service brokerages:** Fidelity, Schwab, and Interactive Brokers offer zero-commission trading with more research and better cash management
+- **Q3 crypto revenue decline (-55%)** is a real signal — Robinhood is exposed to crypto cycles
+
+### Competitive position
+Robinhood owns the **youngest retail investor segment** in the US (average user age mid-20s to mid-30s). As this cohort accumulates wealth, their brokerage account moves up in value. Schwab and Fidelity have not cracked the under-30 demographic. The prediction markets product is unique in regulated brokerage.
+
+### Valuation sense-check
+At ~$72 and roughly $12–14B market cap, Robinhood trades at approximately 6–7× revenue and perhaps 20–25× sustainable earnings (the exceptional Q2 $573M net income may include one-time items; use a normalised figure). That's a reasonable multiple for a fintech growing mid-teens% with a strong brand. Crypto recovery is the key swing factor — a normalised crypto environment could add $200–400M in annual revenue.
+
+---
+
+## ERAS — Erasca
+**Genre: Biotech | Ticker: NASDAQ:ERAS | Risk: Moonshot | Price: ~$15 (Dec 2026)**
+
+### What it does and how it makes money
+Erasca is a **precision oncology company** focused exclusively on the **RAS/MAPK pathway** — arguably the most important oncogenic signalling cascade in cancer (~30% of all cancers have a RAS mutation). Its pipeline:
+
+1. **ERAS-0015 (pan-RAS molecular glue):** A novel mechanism — a "molecular glue" that disrupts the interaction between RAS and its effectors at the protein level, targeting all KRAS mutations simultaneously. Prior KRAS inhibitors (Sotorasib, Adagrasib) only hit one variant (G12C). Phase 1 ongoing; confirmed **partial responses**, meaning real tumour shrinkage is occurring. Full monotherapy Phase 1 data readout expected **H2 2026** — the primary near-term binary catalyst.
+
+2. **ERAS-4001 (SHP2 inhibitor):** Works upstream of RAS; designed for combination therapy with KRAS inhibitors. Phase 1 data pending.
+
+Revenue: **none** (pre-commercial clinical-stage biotech). Cash runway extends through **H2 2028** — adequate to run both programmes through near-term readouts without forced dilution.
+
+### Latest results and financial health
+- **ERAS-0015 Phase 1 partial responses confirmed** — the key scientific validation
+- **+700%+ over prior 12 months** (before the Dec 2026 pullback to ~$15–16)
+- **Cash runway H2 2028** — no near-term dilution risk
+- Price pulled back from ~$18.38 to ~$15 (institutional profit-taking after the 700%+ run, broad biotech risk-off)
+- Not yet profitable; no revenue
+
+### Bull thesis
+(1) **Pan-RAS molecular glue is a highly differentiated mechanism**: ERAS-0015 targets all RAS mutations in principle, addressing the ~70% of KRAS tumours that are NOT the G12C variant (which prior KRAS inhibitors targeted) — the addressable patient population is 3–5× larger. (2) **Partial responses in Phase 1 are a proof-of-concept milestone**: patients showed tumour shrinkage on the drug. (3) **Cash runway is comfortable**: Erasca can reach pivotal Phase 2 data for ERAS-0015 without needing to dilute shareholders at unfavourable prices. (4) **RAS/MAPK is the most commercially important oncology pathway**: a successful pan-RAS drug would be one of the highest-value oncology assets ever created; Amgen's KRAS G12C franchise is a multi-billion-dollar benchmark.
+
+### Catalysts ahead
+- **ERAS-0015 full Phase 1 monotherapy data (H2 2026)**: The principal binary event — if response rate, duration, and tolerability data are strong, the stock could re-rate significantly; if the drug fails to show durable responses or has dose-limiting toxicity, the stock falls sharply
+- **ERAS-4001 Phase 1 data** (combination signal)
+- **Phase 2 initiation** for ERAS-0015 (expected post Phase 1 data)
+- **Partnership/collaboration announcement** — a major pharma company licensing ERAS-0015 would validate the programme
+
+### Main risks and what would break the thesis
+- **Phase 1 is early-stage**: Partial responses are encouraging but many drugs with Phase 1 partial responses fail to show durable efficacy or acceptable tolerability in Phase 2
+- **RAS pathway resistance:** Tumours almost always develop acquired resistance to any RAS-pathway drug; whether ERAS-0015 has a better resistance profile is a Phase 2/3 question
+- **Competitive landscape:** BMS (Mirati acquisition), Eli Lilly, Amgen, Revolution Medicines, and others are developing next-generation RAS inhibitors; ERAS-0015 must demonstrate superiority
+- **Biotech sector risk-off:** A negative readout at ~$15/share would erase most of the recent gains
+
+### Competitive position
+The pan-RAS molecular glue mechanism is Erasca's differentiation. If it works, it addresses the ~70% of KRAS tumours that are NOT the G12C variant — a vastly larger patient population. Compelling argument; must now be backed by durable Phase 1 data.
+
+### Valuation sense-check
+At $15/share (~$600–700M market cap, verify), expensive on Phase 1 data alone — as it should be for a 700%+ performer. The H2 2026 Phase 1 readout will be the definitive price-setter. Hold a small moonshot position; do not add ahead of the binary Phase 1 data event.
+
+---
+
+## ETH — Ethereum
+**Category: Crypto — Smart Contract Platform | Ticker: ETH | Price: ~$1,480 (Dec 7 2026, verify live)**
+
+### What it does and how it makes money
+Ethereum is a **decentralised programmable blockchain** — a global computer running smart contracts and decentralised applications (dApps). It is the dominant platform for:
+- **DeFi (Decentralised Finance)**: Protocols like Uniswap, Aave, Compound built on Ethereum handle billions in daily trading and lending
+- **NFTs and digital assets:** Most high-value NFT markets run on Ethereum or its Layer 2 networks
+- **Stablecoins:** USDC and DAI primarily settle on Ethereum — ironic given RLUSD is migrating there from XRP Ledger (confirmed in XRP tracker, now 74% on Ethereum)
+- **Layer 2 networks:** Arbitrum, Optimism, Base (Coinbase's L2) are built on top of Ethereum, inheriting its security while dramatically reducing fees and cost per transaction
+
+Ethereum's **monetary policy is deflationary post-Merge** (Sep 2022): new ETH is issued as block rewards (mildly inflationary), but transaction fees are **burned** (deflationary). In periods of high network activity, ETH can be net deflationary — supply shrinks.
+
+### Holdings / index / fund structure (UK investor context)
+- Not an ETF; direct asset — owned via Revolut (outside ISA) or Kraken exchange
+- Spot ETH ETFs are US-listed; not directly buyable by UK retail (no UCITS KID)
+- For UK investors: crypto ETNs (WisdomTree/21Shares ETH products) are available on LSE — **however, since April 2026 these cannot go into a standard S&S ISA; new purchases require an Innovative Finance ISA (IFISA)**
+- CGT applies on ETH gains outside ISA structures
+
+### Price context
+- Dec 7 2026: ~$1,480 — fell with BTC in the Dec 5–6 quantum security scare; recovering with broader crypto market stabilisation
+- Well below the 2021 ATH of ~$4,800 and the 2024 cycle high of ~$4,000
+- ETH underperformed BTC throughout the 2024–2025 bull cycle (BTC reached new ATH; ETH did not) — an important note
+
+### Key network metrics (approximate, Dec 2026)
+- **Staking:** ~25–28% of ETH supply is staked post-Merge, earning ~4–5% annual yield; this reduces liquid supply and provides a yield mechanism for holders
+- **DeFi TVL:** ~$50–70B on Ethereum (fluctuates with ETH price — verify live)
+- **Layer 2 ecosystem:** Arbitrum, Optimism and Base handle more daily transactions than Ethereum mainnet; Base (Coinbase) growing fastest; these settle on Ethereum, paying mainnet fees
+
+### Bull thesis
+(1) **Staking yield**: Unlike Bitcoin or XRP, ETH holders can stake their tokens and earn ~4–5% annual yield, making it a productive asset — structurally important for institutional adoption; converts a pure speculation into a yield-bearing asset. (2) **Spot ETH ETFs exist in the US** (approved 2024); US institutions can now access ETH through regulated wrappers. (3) **Network effect dominance in DeFi**: The vast majority of DeFi, NFT and stablecoin activity happens on Ethereum or its Layer 2s; switching costs are high — rebuilding the entire DeFi ecosystem on another chain is not trivial. (4) **Deflationary mechanism at scale**: When DeFi activity is high, ETH burns exceed new issuance — supply shrinks, creating price appreciation pressure. (5) **RLUSD migrating to Ethereum** (74% of RLUSD now on Ethereum per Dec 3 tracker data) is ironically bullish for ETH — Ripple's own stablecoin, designed to route through XRP, has migrated to Ethereum, confirming Ethereum's dominance as the stablecoin settlement layer.
+
+### Main risks
+- **Layer 2 value capture problem**: As activity migrates to L2s, mainnet fee revenue falls; L2s pay some fees to Ethereum for security (data availability) but far less per transaction than mainnet; if L2s capture activity without paying enough to mainnet, ETH's deflationary mechanism weakens
+- **ETH underperformed BTC in 2024–2025**: ETF approvals did not create the sustained demand expected; institutional buyers prefer BTC as "digital gold"; ETH's narrative (yield-bearing smart contract platform) is harder to explain to traditional allocators
+- **Competition from faster chains**: Solana, Aptos, and others have higher TPS and lower fees for simple use cases; long-term ecosystem migration risk
+- **Ethereum's complexity**: Development process is slower than faster-moving competitors; scaling via rollups vs modular blockchains vs single-block finality is still contested
+
+### Valuation sense-check
+At ~$1,480, ETH is ~63–69% below its 2021–2024 peaks. The staking yield (~4–5%) is a genuine return mechanism for stakers — a real differentiator vs XRP or most other cryptos. The fundamental question is whether DeFi grows enough to make ETH genuinely deflationary at scale. At $1,480 vs prior cycle highs of $4,800, there is nominal price recovery potential; the core thesis depends on DeFi/stablecoin activity growth rather than pure narrative. The yield component and RLUSD's migration to Ethereum are genuinely supportive signals.
+
+---
+
+*End of Cycle 4, Run 7 research. 84/89 tickers now covered in Cycle 4. 5 remaining: PYPL, RCAT, SQM, SOL, cETN.*
+
+---
+
 # 2026-12-10 — Cycle 4, Run 6: NBIS, CRWV, BWXT, UUUU, SEDG, BE, ONDS, UMAC, XNDU, IQMX, NU, RXRX
 
 Cycle 4 Run 6 covers two names per genre: AI & Compute (NBIS, CRWV), Energy & Nuclear (BWXT, UUUU), Clean & Batteries (SEDG, BE), Defence & Space (ONDS, UMAC), Quantum (XNDU, IQMX — both remaining in the cycle), Fintech (NU) and Biotech (RXRX). Research date: **10 December 2026**. Figures drawn from company earnings releases, SEC filings, analyst research and secondary press coverage. Re-verify live before acting. Nothing here is financial advice or a recommendation to buy or sell.
