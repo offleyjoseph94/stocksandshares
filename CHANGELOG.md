@@ -4,6 +4,16 @@ Newest entry at the top. Each entry covers one weekly research cycle.
 
 ---
 
+## 2026-12-21 — Weekly research refresh (limited-scope run)
+
+- **Scope caveat**: web research this run was patchy (several sites unreachable, secondary sources conflicting). Only figures I could support were changed; all other prices/yields are unchanged from 2026-12-14 and should be verified live.
+- **NVDA $127 → ~$138**: Dec 17 close $137.77 (+11.8%, best day since Huang's return) on reports of an Anthropic deal and a softer US stance on China; still ~42% below the Oct 6 record ($239). Congressional/DOJ probes unresolved. SMH ETF note updated.
+- **MU price set to ~$800 (was null)**: Q1 FY2027 reported Dec 17 — record results, ~$68B guide, $36B buyback added, but shares fell after hours on flat margin guidance. Sources conflict on revenue scale versus the earlier entry, so flagged UNVERIFIED.
+- **Broad AI rally Dec 17** (AMD, AVGO, MRVL, CRWV reported up); S&P 500 ~7,197, Nasdaq ~24,420. Exact prices for these not confirmed, so left unchanged.
+- **Income (DIV)**: BATS ex-dividend Dec 24 is now 3 days away. **Fixed a missing comma between the Shell and AbbVie entries that left the `DIV` array as invalid JavaScript** (income section would not have rendered). Searched for dividend cuts: Douglas Emmett and Campbell's cut payouts, but neither is on the list; no cuts found among tracked names.
+- **IPOs**: no changes — December US calendar reported empty; no confirmed new pricing dates found.
+- No names added or removed; all six genres already at 9–16 names.
+
 ## 2026-12-14 — Weekly research refresh
 
 ### Macro context
