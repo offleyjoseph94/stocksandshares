@@ -1,3 +1,72 @@
+# 2026-12-24 — Cycle 4 final run (Run 8) + Cycle 5 start: ETN, ARM, ANT, ARRY, SQM, RCAT, PYPL, SOL, XRP, cETN | VHYG, O
+
+*Research only — not financial advice. Figures are approximate and dated; several were taken from secondary news coverage and a few sources conflicted, so verify live. Cycle 4 closes with this run (10 remaining names). Cycle 5 opens with 2 DIV-priority names (VHYG, O), per the income-first rule.*
+
+**Disclosure on ANT:** ANT is Anthropic, the company that makes the AI model writing this briefing. Read that section sceptically and weigh it against independent sources.
+
+## Your holdings this week
+- **VHYG (held):** diversified high-yield global equity; cheap and broad, but 'high dividend' screens tilt to financials, energy, staples and health. Accumulating, so no cash income arrives (see below).
+- **XRP (held, Kraken):** no genuine adoption improvement found; tracker row added to XRP_RESEARCH.md.
+- **RGTI** not in this week's slate.
+
+---
+
+## VHYG — Vanguard FTSE All-World High Dividend Yield UCITS ETF (USD Acc) [ETF / income, Cycle 5]
+- **What it is:** tracks the FTSE All-World High Dividend Yield Index — large/mid caps in developed and emerging markets paying above-average dividends, **excluding REITs**. Roughly 2,440 stocks (Vanguard page, 30 Sep 2026). Accumulating share class: dividends are reinvested inside the fund, so no cash payout. Inside an ISA that is tax-neutral, but it does not itself produce cashflow — to draw income you would have to sell units (or hold the distributing class, VHYL).
+- **Top holdings (late 2026, approximate):** JPMorgan ~2.0%, Samsung Electronics ~1.7%, ExxonMobil ~1.7%, J&J ~1.5%, AbbVie ~1.2%. Top-10 concentration is low versus the S&P 500, which is the point. Geographic mix: US the largest weight (I did not verify the exact %), with meaningful Europe/UK, Japan, Taiwan/Korea/China. Sector tilt (typical for this index; not verified live): financials, health care, energy, consumer staples, telecoms; very light on tech and no real estate.
+- **Costs:** OCF — I could not confirm from this week's sources; I recall ~0.29% but check the KID. Tracking difference not verified. Domicile Ireland; US dividends carry withholding inside the fund (typically 15%) that you cannot reclaim.
+- **Bull:** broad, diversified value/income tilt, complements VUAG's growth/tech-heavy S&P 500 exposure. **Risks:** yield-screened indices can hold 'yield traps' (price fell, not payout rose); sectors cyclical (banks, energy); lower growth than the market over tech-led periods; overlap with VUAG (JPM, XOM, JNJ etc. also in S&P 500).
+- **Valuation sense-check:** not a single-company question; the fund trades at a lower P/E and higher yield than the world index by construction. Exact figures n/a.
+
+## O — Realty Income [DIV, Cycle 5]
+- **Business:** largest net-lease REIT; long leases to ~15,000+ retail/industrial properties, rents with annual escalators. Pays **monthly**, raises the dividend in small steps each quarter.
+- **Latest (Q3 2026, reported ~early Nov):** AFFO/share $1.12, +3.7% y/y; FY26 AFFO guide raised to $4.45–4.46; occupancy 98.8%; annualised dividend $3.258/share at 30 Sep; payout ~72.6% of AFFO; $10bn investment target reaffirmed. Commentary flagged higher rates as a headwind to growth (acquisition spreads).
+- **Dividend history:** raised for 100+ consecutive quarters; **never cut since the 1994 NYSE listing** as far as I'm aware; monthly payments are uninterrupted. Yield ~5.5% (per watchlist, ~Dec 2026) — high because of the REIT structure plus some price weakness, not distress. Cover ~73% of AFFO is reasonable (REITs must distribute most income, so little retained cash; growth is funded by debt/equity issuance).
+- **Risks:** interest rates (refinancing, cost of capital), tenant concentration in weaker retailers, issuing equity below NAV. US stock: 15% withholding with W-8BEN; growth in dividend is slow (~2%/yr).
+- **Valuation:** ~15–16x AFFO implied (price ÷ $4.45) if price is near $70–75 — I did not verify live price, so treat as indicative.
+
+## ETN — Eaton [AI & Compute / power]
+- **Business:** electrical equipment (switchgear, UPS, power distribution), aerospace, vehicle; now ~70%+ electrical. Direct beneficiary of data-centre power build-outs.
+- **Q3 2026 (3 Nov):** sales ~$8.9bn (+28%, organic +19%); adj. EPS $3.68; record segment margin 25.3%; data-centre revenue ~+65% y/y; electrical backlog +46%. FY26 adj. EPS guide raised to $13.70–13.80; organic growth 13–15%. Agreed to buy COL Group (~€810m).
+- **Bull:** multi-year grid/AI power demand, large backlog, pricing power. **Risks:** a pause in hyperscaler capex, backlog conversion/supply chain, acquisition integration, premium valuation (~25x+ forward on the guide — price not verified). Dividend payer, modest yield (~1% order of magnitude; unverified).
+
+## ARM — Arm Holdings [AI & Compute]
+- **Business:** licenses CPU architecture and collects royalties per chip shipped (smartphones, now data centre/AI, auto). Moving into making its own silicon ("AGI CPU"), which could put it in competition with some licensees.
+- **FQ2 FY27 (4 Nov):** revenue $1.44bn (+27%); licensing $773m (+50%); royalties $670m (+8%, missed ~$721m est.); data-centre royalties ~doubled; Q3 guide $1.54bn ±$50m, non-GAAP EPS ~$0.56. GAAP income fell. Management outlined up to ~$2bn from its own AGI CPU over FY27–28.
+- **Bull:** royalty rate rises with Armv9/data-centre share. **Risks:** slow royalty growth, smartphone cyclicality, RISC-V, customer conflict from own chips, very high valuation multiple, SoftBank majority holder/overhang.
+
+## ANT — Anthropic [AI & Compute, new IPO] *(see conflict disclosure above)*
+- **Event:** listed on Nasdaq 19 Nov 2026; priced at $83; opened ~$111.50, closed day one ~$97.17; reportedly ~$88.9 on 20 Nov (single low-quality source). Base deal ~$81bn (record). Implied valuation reported at ~$1.3–1.5tn (sources differ). I have no price data after 20 Nov.
+- **Fundamentals:** IPO filing showed ~$16.3bn H1 2026 revenue (per secondary reports). Business: frontier AI models (Claude) via API and subscriptions; heavy compute spend, dependent on cloud/chip partners.
+- **Catalysts:** first earnings as a public company; staged insider lock-up expiries (largest, up to ~3bn shares, tied to Q1 2027 results) — a supply overhang. **Risks:** extreme valuation vs revenue, compute cost, competition (OpenAI, Google), regulation, volatility post-IPO. Newly listed, no dividend. Verify everything from the prospectus, not from me.
+
+## ARRY — Array Technologies [Clean & Batteries]
+- **Business:** utility-scale solar trackers. **Q3 2026 (4 Nov):** revenue $330.2m (-16% y/y, slightly above est.); adj. EPS $0.06 (miss); gross margin hit by a 45X tax-credit receivable reserve (21.0%); record orders/awards $2.6bn (+42%). FY26 revenue guide cut to $1.34–1.40bn; adj. EBITDA $190–210m. Pending stock-for-stock merger with Shoals (status after early Nov not verified).
+- **Bull:** record backlog, US solar build-out. **Risks:** project delays, policy/tariff/tax-credit changes, margin pressure, merger execution, leverage.
+
+## SQM — Sociedad Química y Minera [Clean & Batteries]
+- **Business:** lithium (Atacama brine), iodine, fertiliser; lithium partnership with Codelco (Novandino) running to 2060. **Q3 2026 (17 Nov):** revenue ~$2.1bn (+80%), net income $544m (+205%) but missed estimates; Novandino realised price ~$19.6/kg (about -10% q/q, +123% y/y); management expects Q4 prices substantially lower. 2026 lithium sales guide ~280–290kt LCE.
+- **Bull:** low-cost brine, long concession through partnership. **Risks:** lithium price cycle (falling), Chilean politics, Codelco governance, Chinese supply. Pays a dividend (variable; yield not verified).
+
+## RCAT — Red Cat Holdings [Defence & Space]
+- **Business:** small US drone maker (Teal, FlightWave) for military/government. **Q3 2026:** revenue ~$11.8m (+22% y/y), gross margin ~0.6%; **withdrew 2026 revenue guidance** after contract awards/funding slipped and it was not a finalist in Drone Dominance 2; cash ~$242.7m; announced bid for Steyr Motors AG. Heavy inventory build (~$127m per one analysis).
+- **Bull:** US push for domestic drones, strong cash. **Risks:** contract-dependent, near-zero margins, dilution history, guidance pulled — a warning sign. Highly speculative.
+
+## PYPL — PayPal [Fintech]
+- **Business:** payments (checkout, Venmo, Braintree), earns take-rate on volume. **Q3 2026 (27 Oct):** adj. EPS $1.45 (+8%, beat); revenue $8.58bn (slight miss); FCF $1.43bn (-17%); ~$1.5bn buybacks in the quarter; shares outstanding ~858m vs 960m a year ago; FY26 adj. EPS guide raised to ~$5.60; **quarterly dividend $0.14** (payable 24 Dec) — a young dividend (initiated 2025), ~1% yield order of magnitude.
+- **Bull:** cheap multiple (~mid-teens P/E on guide; price unverified), buybacks. **Risks:** share loss to Apple Pay/Stripe, branded checkout growth slowing, GAAP profit and cash flow falling.
+
+## SOL — Solana [Crypto]
+- Price snapshot ~$90 (undated Decrypt page; watchlist says ~$77 in Aug) — **price unreliable, verify live**. Spot SOL ETFs exist; cumulative net flows were reportedly slightly negative (~-$90m) as of early Nov, dominated by Bitwise's BSOL. High throughput, strong developer/stablecoin activity, but history of outages, inflationary issuance, and high beta to BTC. Sentiment/network-usage asset with no cash flows to you.
+
+## XRP — covered in the tracker (see XRP_RESEARCH.md)
+- Price ~$0.7–0.95 range this month after the 5–6 Dec quantum scare; escrow Dec 1 release 1bn, ~700m re-locked; no new adoption data. Unchanged picture.
+
+## cETN — Crypto ETNs (e.g. BTC ETNs from WisdomTree/21Shares) [Crypto wrapper]
+- Exchange-traded notes backed by crypto, listed on FCA-recognised exchanges since Oct 2025. Watchlist notes they **cannot be held in a standard ISA since Apr 2026** — verify with your platform. Costs: management fee (~0.2–0.5% typical, check issuer), spread, no yield; ETN = debt instrument of issuer, though usually collateralised. Tracks BTC price one-for-one less fees; same volatility. Gains outside an ISA fall under CGT.
+
+---
+
 # 2026-12-17 — Cycle 4, Run 7: CBRS, ANET, UEC, DNN, SLDP, EOSE, KTOS, ASTS, SOFI, HOOD, ERAS, ETH
 
 Cycle 4 Run 7 covers: AI & Compute (CBRS, ANET), Energy & Nuclear (UEC, DNN), Clean & Batteries (SLDP, EOSE), Defence & Space (KTOS, ASTS), Fintech (SOFI, HOOD), Biotech (ERAS), Crypto (ETH). Research date: **17 December 2026**. Figures drawn from company earnings releases, SEC filings, analyst research and secondary press coverage — re-verify live before acting. Nothing here is financial advice or a recommendation to buy or sell.

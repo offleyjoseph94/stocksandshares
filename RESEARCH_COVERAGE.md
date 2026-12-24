@@ -6,9 +6,31 @@ Tracks which watchlist tickers have received a weekly deep-dive in the **current
 
 ---
 
-## Current cycle: 4
+## Current cycle: 5
 
-## Covered this cycle (84/89)
+## Covered this cycle (2/89)
+
+### Run 1 (2026-12-24) — DIV priority restart:
+- VHYG [DIV — ETF] (2026-12-24)
+- O [DIV] (2026-12-24)
+
+---
+
+## Cycle 4 — COMPLETE (closed 2026-12-24)
+
+### Final run (Run 8, 2026-12-24) — remaining 10 uncovered names:
+- ETN [AI & Compute] (2026-12-24)
+- ARM [AI & Compute] (2026-12-24)
+- ANT [AI & Compute] (2026-12-24)
+- ARRY [Clean & Batteries] (2026-12-24)
+- SQM [Clean & Batteries] (2026-12-24)
+- RCAT [Defence & Space] (2026-12-24)
+- PYPL [Fintech] (2026-12-24)
+- SOL [CRYPTO] (2026-12-24)
+- XRP [CRYPTO] (2026-12-24)
+- cETN [CRYPTO] (2026-12-24)
+
+### Earlier Cycle 4 coverage (runs 1–7):
 
 ### Run 7 (2026-12-17) — stockData cross-genre final sweep:
 - CBRS [AI & Compute] (2026-12-17)
