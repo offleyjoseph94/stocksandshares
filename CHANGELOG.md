@@ -4,6 +4,16 @@ Newest entry at the top. Each entry covers one weekly research cycle.
 
 ---
 
+## 2026-12-28 — Weekly research refresh (limited-scope run)
+
+- **Scope caveat**: web search this run returned patchy, partly undated results. Only figures backed by a dated source were changed; everything else is unchanged from 2026-12-21 and should be verified live.
+- **Market**: Dec 24 (shortened session) S&P 500 closed ~7,431 (+0.7%), Nasdaq ~25,190, Dow ~50,540; week S&P +1.8%. Driver cited: six-month extension of the US-China trade truce plus megacap strength.
+- **MU $800 → ~$760**: Dec 24 close (-1.4% on the day, single source). Note updated; still flagged as needing live verification.
+- **AVGO**: one undated source suggests ~$398 (vs $351 in the dashboard). Not applied: date unclear. Check live.
+- **Income (DIV)**: BATS ex-dividend date (Dec 24) has passed; removed the "URGENT" flag. Dividend-cut scan: FMC suspended its dividend (Dec 17/21), PennyMac Mortgage Trust cut 25% to $0.30, Redwood Trust cut to $0.02, Ambev's distribution fell ~43%. None are on the DIV list, so no changes needed.
+- **IPOs / ETFs / universe**: no changes; no names added or removed.
+- Validated: `stockData` and `ipoData` parse as JSON; `DIV` (18) and `ETF` (12) parse as JavaScript.
+
 ## 2026-12-21 — Weekly research refresh (limited-scope run)
 
 - **Scope caveat**: web research this run was patchy (several sites unreachable, secondary sources conflicting). Only figures I could support were changed; all other prices/yields are unchanged from 2026-12-14 and should be verified live.
