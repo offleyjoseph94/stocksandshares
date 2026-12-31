@@ -8,7 +8,23 @@ Tracks which watchlist tickers have received a weekly deep-dive in the **current
 
 ## Current cycle: 5
 
-## Covered this cycle (2/89)
+## Covered this cycle (14/89)
+
+### Run 2 (2026-12-31) — DIV priority continues:
+- LGEN [DIV] (2026-12-31)
+- VZ [DIV] (2026-12-31)
+- MO [DIV] (2026-12-31)
+- BATS [DIV] (2026-12-31)
+- IUKD [DIV — ETF] (2026-12-31)
+- T [DIV] (2026-12-31)
+- ENB [DIV] (2026-12-31)
+- IMB [DIV] (2026-12-31)
+- AV. [DIV] (2026-12-31)
+- XOM [DIV] (2026-12-31)
+- NG. [DIV] (2026-12-31)
+- HSBA [DIV] (2026-12-31)
+
+*(Remaining DIV uncovered in Cycle 5: KO, JNJ, ABBV)*
 
 ### Run 1 (2026-12-24) — DIV priority restart:
 - VHYG [DIV — ETF] (2026-12-24)

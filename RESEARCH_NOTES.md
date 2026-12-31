@@ -1,3 +1,82 @@
+# 2026-12-31 — Cycle 5, Run 2: LGEN, VZ, MO, BATS, IUKD, T, ENB, IMB, AV., XOM, NG., HSBA
+
+*Research only — not financial advice. Figures are approximate and dated, taken from search summaries of company releases and news; anything marked "n/a" or "unverified" could not be confirmed. Verify live before relying on any number. Income names are prioritised per the rotation rule; 3 DIV names remain (KO, JNJ, ABBV).*
+
+## Your holdings this week
+- **VHYG (held):** covered last run. This week's slate overlaps it: LGEN, BATS, HSBA, XOM, AV. are the kind of high-yield names a global high-dividend index tends to own, so several of these are indirect exposure you may already have via VHYG (check the factsheet for exact weights).
+- **XRP (held, Kraken):** tracker row added to XRP_RESEARCH.md — still no adoption inflection; December ETF flows were negative.
+- **RGTI:** not in this week's slate.
+
+---
+
+## LGEN — Legal & General [DIV, UK insurer/asset manager]
+- **Business:** pension risk transfer, workplace/retail savings, asset management (LGIM), protection.
+- **Latest (H1 2026, Aug 2026):** core operating EPS +11% to 12.15p; Solvency II operating surplus generation per share +7% to 14.16p; Solvency II ratio 201% (217% a year earlier; target range 160–190%+ — still above it, but the fall was bigger than forecast). Interim dividend raised 2% to 6.24p (ex-div 20 Aug, paid 25 Sep). £1.2bn 2026 buyback, ~£450m done by end July. A Q3 trading update was due 16 Nov; I did not find it.
+- **Dividend:** dashboard cites ~7.5% yield. Dividend history: L&G cut its dividend in 2008–09 (financial crisis) — my recollection, unverified this week. Growth since is policy-led (watchlist notes 17 years of growth; dividend growth now ~2% a year, slower than past).
+- **Yield trap check:** high yield partly reflects a depressed, low-growth-multiple share price. Cover looks fine on capital generation, but the yield is high mainly because the market pays little for the shares, not because the business is exceptional. Watch capital ratio drift (217%→201%) and buyback-funded EPS growth.
+- **Bull:** pension risk transfer demand, cash generation, buybacks. **Risks:** asset-management flows, credit/annuity pricing, solvency drift, rate sensitivity. **Valuation:** n/a precisely; single-digit P/E range typical (unverified).
+
+## VZ — Verizon [DIV, US telecoms]
+- **Latest (Q3 2026, 26 Oct):** Q3 free cash flow $7.8bn (+12.1%); 9-month FCF $18.0bn (+14.3%); FY FCF growth guidance raised to ~12%; adj. EPS guide $5.04–5.06; third straight raise. Net unsecured debt $123.7bn (2.3x adj. EBITDA) vs $128.7bn in Q2. 9-month returns: $8.8bn dividends + $4.0bn buybacks.
+- **Dividend:** dashboard says raised for the 20th straight year (Sep 2026), ~6.1% yield; I could not confirm the new rate from sources this week. 9-month dividends $8.8bn vs FCF $18.0bn → roughly half of FCF, comfortable. Not cut in the modern era (unverified long history).
+- **Yield trap?** Yield is high because the stock is valued as a slow-growth, debt-heavy utility-like business, but cash cover is improving. Debt load is the key risk. **Bull:** subscriber momentum, deleveraging. **Risks:** price competition (cable/AT&T/T-Mobile), heavy debt, capex, lead-clad legacy lead-clad cable liabilities (unverified). 15% US WHT applies with W-8BEN.
+
+## MO — Altria [DIV, US tobacco]
+- **Latest (Q3 2026, 29 Oct):** adj. EPS $1.52 (+4.8%); revenue $6.13bn (+1.0%); FY adj. EPS guide raised to $5.66–5.74 (+4.5–6.0% on $5.42); buyback authorisation expanded by $1bn through Dec 2027. NJOY ACE remains off the US market (guidance assumes no return in 2026); Helix/NJOY suing the FDA.
+- **Dividend:** quarterly $1.11 ($4.44 annualised, +4.7% in Aug; 61st increase in 57 years). Payout ≈ 4.44/5.70 ≈ 78% of adj. EPS (my arithmetic on guidance midpoint) — high but within its ~80% target. Never cut in its modern history (unverified over the full period).
+- **Yield trap?** Yield ~5.8% reflects structural cigarette volume decline (offset by pricing), not a one-off price crash. **Bull:** pricing power, buybacks, cash returns. **Risks:** accelerating volume declines, illicit vapes/FDA, smoke-free transition (NJOY, on!), ESG exclusion, payout already high. 15% US WHT.
+
+## BATS — British American Tobacco [DIV, UK/global tobacco]
+- **Latest (H1 2026, 30 Jul):** adj. diluted EPS +7.9%; revenue +1.4% (+2.9% constant FX); US +8.5%, AME +0.9%, APMEA −6.3%. Modern Oral (Velo) now the largest New Category: revenue +65.9%, 39.2% volume share in top markets. FY EPS growth guided around middle of 5–8%. £1.3bn 2026 buyback ~half done; leverage target 2.0–2.5x by year-end.
+- **Dividend:** commitment to growth in sterling; dashboard cites 61.26p quarterly (~£2.45 annualised, ~5.5% yield; ex-div 24 Dec passed). I did not verify the interim per-share figure. Long unbroken record (watchlist says 25+ years).
+- **Yield trap?** High yield mirrors tobacco de-rating and ex-growth; payout supported by cash flow rather than price collapse. **Bull:** Velo/glo/Vuse growth, deleveraging, buyback. **Risks:** regulation (menthol/flavour bans), US vapour illicit competition, FX, litigation (Canada settlement history), Reynolds/ITC exposure. UK-listed: no WHT. Also ~5% of IUKD.
+
+## IUKD — iShares UK Dividend UCITS ETF [DIV / ETF]
+- **Index/structure:** tracks FTSE UK Dividend+ Index; distributing (quarterly); TER ~0.40% per justETF; ISIN IE00B0M63060; GBP. ~50–51 holdings (Oct 2026). Fund size ~£1.2bn (sources £1.196–1.238bn). Trailing 12-month distribution yield ~4.6% (24 Dec 2026 iShares snapshot; other pages 4.56–4.77%).
+- **Top holdings (late 2026, approximate):** BAT ~5.0%, L&G ~4.8%, NatWest ~4.5%, others — equal-ish weighting, so top-10 concentration is modest.
+- **Mechanics for you:** it pays out cash (taxable outside the ISA, fine inside it). Tracking difference not verified. **Risks:** heavy tilt to financials, tobacco, energy and miners; UK-only (no US/tech); high-yield screen can include yield traps; overlap with VHYG's UK slice and with LGEN/BATS/AV. covered here. Liquidity: £1bn+ fund is adequately liquid; check Revolut availability (watchlist flags uncertainty).
+
+## T — AT&T [DIV, US telecoms]
+- **Latest (Q3 2026, ~22 Oct):** FCF $5.0bn (vs $4.9bn); FY FCF guide $18bn+ (2026), $19bn+ (2027), $21bn+ (2028). 39m+ fibre locations (40m by end-2026, 60m+ by 2030); Q3 fibre net adds 442k. Returned ~$4.8bn in Q3 incl. $2.8bn buybacks; plan $45bn+ returns 2026–28.
+- **Dividend:** held flat at $1.11/yr ($0.2775/qtr). **It WAS cut** — roughly halved in 2022 on the WarnerMedia spin (past cut is on record). Annual dividends ~$8bn vs FCF $18bn → ~45% payout — well covered. Yield ~5% per dashboard.
+- **Yield trap?** No — the cut already happened; cover is now strong, but there is no dividend growth (buybacks are the return lever). **Bull:** fibre/convergence. **Risks:** debt (~high), competition, copper/legacy lead cable liability, flat dividend loses to inflation. 15% US WHT.
+
+## ENB — Enbridge [DIV, Canadian pipelines]
+- **Latest (Q3 2026, 6 Nov):** DCF C$2,689m vs C$2,566m; 9-month DCF C$9,488m vs C$9,246m; adj. EPS C$0.49 (vs 0.46); >C$3bn gas transmission projects in service; 2026 guidance reaffirmed. Q3 DCF/share ≈ C$1.23 by my arithmetic on ~2,192m shares.
+- **Dividend:** the quarterly rate/payout ratio were not in what I found. From memory (unverified): ~C$0.97/qtr, 30+ years of consecutive annual increases, payout targeted at ~60–70% of DCF. Yield ~6% (not verified this week).
+- **Yield trap?** Probably not — contracted/regulated cash flows — but leverage (~high debt/EBITDA) and rates matter. **Risks:** interest rates, project execution, Line 5, regulatory/political. Note: Canadian dividends face 15% Canadian WHT under UK–Canada treaty; Revolut availability unverified.
+
+## IMB — Imperial Brands [DIV, UK tobacco]
+- **Latest (FY26 to 30 Sep, reported 17 Nov):** FY26 dividend per share ~+4% (exact pence not confirmed; FY25 was 160.32p); FY26 £1.45bn buyback completed; FY27 buyback £1.5bn started; ≥£320m annual cost savings by 2030.
+- **Dividend:** policy growth ~4% a year; quarterly payments. Imperial rebased its dividend in 2020 (from memory, unverified). Yield not verified this week (not on the DIV list as a yield figure I could confirm).
+- **Yield trap?** Buyback + dividend ≈ most of FCF; payout is heavy. **Bull:** cash returns, Blu/NGP. **Risks:** declining cigarette volumes, NGP execution, illicit vapes, leverage.
+
+## AV. — Aviva [DIV, UK composite insurer]
+- **Latest:** search only returned H1 2025 (operating profit £1,068m +22%; Solvency II cover 206%; interim dividend 13.1p +10%). **H1 2026 results not found** — treat as n/a. Dashboard cites yield ~6.1% and Solvency II ~220%+ (Dec 2026, unverified).
+- **Dividend:** cut sharply in 2020 (COVID/PRA guidance; payouts reinstated later) — from memory; steady growth since. **Yield trap?** Not obvious; strong capital and cash generation with a progressive dividend, but the company is still rerated from its post-Direct Line/integration expectations (unverified). **Risks:** UK motor/home claims, longevity/pricing, regulatory, FX of capital. UK: no WHT.
+
+## XOM — Exxon Mobil [DIV, US oil major]
+- **Latest (Q3 2026, 30 Oct):** reported $15.4bn ($3.72/sh), adj. $17.5bn ($4.23/sh); CFO $25.7bn; FCF $19.1bn. Returned $9.4bn ($4.3bn dividends + $5.1bn buybacks). Upstream earnings fell on lower crude; Energy Products up on refining margins ($9.1bn). $20bn buyback planned for 2027. FY26 capex $27–29bn.
+- **Dividend:** Q4 dividend raised to $1.07 (44-year streak of annual increases). Yield ~2.6% (dashboard, ~$157). Dividends ~$17bn/yr vs YTD FCF $39bn — very comfortable. It has not been cut in the long streak. **Yield trap?** No — low yield, high cover. **Risks:** oil price slump, refining-margin normalisation, capex ramp, energy transition. 15% US WHT.
+
+## NG. — National Grid [DIV, UK/US utilities]
+- **Latest:** search returned FY24/25 and earlier, not FY25/26 (March 2026 year-end) results — n/a. Known: £7bn rights issue (2024, 645p, 7-for-24); FY24 dividend 58.52p rebased; policy to grow with UK CPIH; record £9.8bn capex in FY25; large capex through 2029 (grid upgrades, electrification/AI demand).
+- **Dividend:** **was cut/rebased** in 2024 alongside the rights issue (annual rate effectively reset) — previous history was steady growth. Yield ~4.0% per dashboard (Dec 2026, unverified). **Yield trap?** Regulated returns make cash flows predictable; main risk is funding the capex and the regulatory settlement. **Risks:** rates, Ofgem/US regulators, execution, further equity raises. UK-listed: no WHT.
+
+## HSBA — HSBC Holdings [DIV, global bank]
+- **Latest (Q3 2026, 27 Oct):** reported PBT $9.6bn (+32%); ex-notable items $10.0bn (+10%); 9-month PBT $29.2bn (+26%). Third interim dividend $0.10/share (flat on prior year). CET1 13.9% (−0.2pt; target 14–14.5% medium term). $1bn buyback completed 28 Sep; new buyback up to $1bn. Shares fell ~5–7% on the day on margin/outlook concerns (sources vary).
+- **Dividend:** historically **suspended in 2020** at PRA request, restored later — key lesson for banks. Payout target ~50% of earnings; yield ~3.7% per dashboard (Sep 2026; stale). **Yield trap?** No — moderate yield, strong earnings, but dividends and buybacks track earnings and capital. **Risks:** falling global rates (NII), Hong Kong/China property credit, geopolitics, CET1 below target. UK-listed: no UK WHT; Revolut availability unverified.
+
+---
+
+### Cross-cutting takeaways
+- Income quality is clearest where **cash cover is high and the yield is low** (XOM) or **cover is improving** (VZ, T). The highest-yield names here (LGEN, MO, BATS, IMB) are high because of structural de-rating/decline, not temporary price dips — that is the real "yield trap" question, not whether the dividend is cut tomorrow.
+- **Past cuts on record:** AT&T (2022), National Grid (2024 rebase), HSBC (2020 suspension), Aviva (2020), Legal & General (2008–09 era, unverified), Imperial (unverified). Never-cut-in-modern-history: MO, XOM (streaks).
+- **Concentration with VHYG/IUKD:** UK tobacco/insurers/banks recur across IUKD, VHYG and individual picks — avoid double-counting exposure.
+- Search coverage was thin for AV., NG., ENB payout and IMB per-share data; do not treat those sections as complete.
+
+---
+
 # 2026-12-24 — Cycle 4 final run (Run 8) + Cycle 5 start: ETN, ARM, ANT, ARRY, SQM, RCAT, PYPL, SOL, XRP, cETN | VHYG, O
 
 *Research only — not financial advice. Figures are approximate and dated; several were taken from secondary news coverage and a few sources conflicted, so verify live. Cycle 4 closes with this run (10 remaining names). Cycle 5 opens with 2 DIV-priority names (VHYG, O), per the income-first rule.*
@@ -8237,7 +8316,7 @@ This week's deep-dive covers **12 income and dividend names** from the `DIV` wat
 
 **Bull thesis:** AT&T Fibre is the hidden growth engine. As the rollout to 30M+ locations completes (~2026–2027), capital expenditure falls sharply and FCF accelerates. At that point, management has scope to restart dividend growth, initiate buybacks, or further accelerate debt reduction — all three are positive. The 5G network investment is fully deployed; the maintenance phase is structurally lower capex than buildout.
 
-**Main risks:** The 2022 cut permanently damaged AT&T's income-investor reputation — the history of cuts weighs on the story. Wireless price competition from T-Mobile and Verizon pressures ARPU. Residual litigation risk from legacy lead-sheath cables (environmental liability disclosed 2023). Fibre buildout must complete efficiently. Lead cable remediation cost uncertainty. US withholding tax 15% with W-8BEN.
+**Main risks:** The 2022 cut permanently damaged AT&T's income-investor reputation — the history of cuts weighs on the story. Wireless price competition from T-Mobile and Verizon pressures ARPU. Residual litigation risk from legacy lead-clad cables (environmental liability disclosed 2023). Fibre buildout must complete efficiently. Lead cable remediation cost uncertainty. US withholding tax 15% with W-8BEN.
 
 **Competitive position:** Wireless oligopoly of three (Verizon, AT&T, T-Mobile), with T-Mobile having taken the most market share since its Sprint merger. AT&T's Fibre network is a genuine long-term competitive asset vs cable. Business segment provides government and enterprise contract visibility.
 
